@@ -234,3 +234,52 @@ Russland | Elesh | Tatarische Pastetchen mit Huhn und Kartoffeln | 90
 Russland | Pirozhki | Gefüllte Hefeteigtaschen | 120
 Ukraine | Chebureki | Frittierte Teigtaschen mit Hackfleisch | 60
 Rumänien | Papanași | Quark-Krapfen mit Schmand und Marmelade | 45
+
+# --- TasteAtlas Awards 26/27: Gebäck (Platz 41 bis 100) ---
+Niederlande | Appelflap | Blätterteigtasche mit Apfelfüllung | 45
+Tunesien | Bambalouni | Frittierte Teigringe mit Zucker | 75
+Malta | Pastizz | Blättrige Teigtasche mit Ricotta oder Erbsenmus | 90
+Malta | Imqaret | Frittierte Teigrauten mit Dattelfüllung | 75
+Indien | Samosa | Frittierte Teigdreiecke mit Kartoffel-Erbsen-Füllung | 75
+Italien | Graffe Napoletane | Neapolitanische Kartoffel-Donuts mit Zucker | 120
+Italien | Cornetto | Italienisches Frühstückshörnchen | 240
+Griechenland | Spanakopita | Filoteig-Pastete mit Spinat und Feta | 75
+Griechenland | Roxakia | Kakao-Vanille-Schnecken in Sirup | 75
+Griechenland | Fouskakia | Frittierte Hefebällchen von der Insel Skopelos | 90
+Rumänien | Plăcintă | Dünne gefüllte Teigfladen aus der Pfanne | 75
+Türkei | Burma kadayıf | Engelshaar-Rollen mit Pistazien in Sirup | 75
+Türkei | Kadayıf dolması | Frittierte Engelshaar-Röllchen mit Nüssen in Sirup | 60
+Türkei | Kalburabastı | Grießgebäck mit Walnüssen in Sirup | 75
+Lettland | Pīrādziņi | Hefehörnchen mit Speck und Zwiebeln | 120
+Jamaika | Jamaican patty | Gelbe Teigtasche mit würzigem Hackfleisch | 90
+Russland | Echpochmak | Tatarische Teigdreiecke mit Fleisch und Kartoffeln | 100
+Frankreich | Choux à la crème | Windbeutel mit Cremefüllung | 75
+Frankreich | Chouquette | Kleine Windbeutel mit Hagelzucker | 45
+Ungarn | Pogácsa | Kleine herzhafte Hefegebäcke | 100
+Ungarn | Kürtőskalács | Baumstriezel mit Zuckerkruste | 120
+Tschechien | Vdolky | Hefekrapfen mit Marmelade | 90
+Tschechien | Koláče | Runde Hefeteilchen mit Quark, Mohn oder Pflaumenmus | 120
+Portugal | Bolinhos de chuva | Kleine frittierte Teigbällchen mit Zimt und Zucker | 30
+USA | Apple Cider Doughnut | Donuts mit Apfelmost und Zimtzucker | 60
+Serbien | Gibanica | Filoteig-Auflauf mit Käse und Ei | 75
+Litauen | Skruzdėlynas | "Ameisenhaufen" aus frittierten Teigblättern mit Honig und Mohn | 90
+Israel | Rugelach | Gerollte Hörnchen mit Schokolade oder Nüssen | 90
+Irak | Kahi and geymar | Blättriges Gebäck mit dickem Rahm und Sirup | 90
+Schweden | Semla | Kardamombrötchen mit Mandelmasse und Sahne | 120
+Kanada | Beaver tails | Flach gezogenes, frittiertes Hefegebäck mit süßem Belag | 90
+Kanada | Butter tarts | Mürbeteigtörtchen mit Butter-Zucker-Füllung | 60
+Haiti | Pâté haïtien | Blätterteigtaschen mit Fleisch- oder Fischfüllung | 90
+
+# --- Weihnachtsessen der Welt ---
+Puerto Rico | Arroz con gandules | Gewürzreis mit Straucherbsen | 50
+Peru | Pavo navideño | Weihnachtlicher Truthahn mit Apfelmus und Rosinenreis | 240
+Japan | Christmas Chicken | Frittiertes Hähnchen zu Weihnachten, bekannt durch KFC | 60
+Vereinigtes Königreich | Roast Turkey | Weihnachtlicher Truthahn mit Füllung, Ofenkartoffeln und Rosenkohl | 240
+Indien | Appam mit Kerala-Hühnercurry | Reis-Kokos-Pfannkuchen mit würzigem Hühnercurry | 90
+Libanon | Habash Mahshi | Truthahn mit Gewürzreis, Hackfleisch und Nüssen | 240
+
+# --- Kabeljau der Welt ---
+Kanada | Cod au Gratin | Kabeljau in Käsesauce überbacken | 50
+Kroatien | Bakalar na bijelo | Stockfisch mit Kartoffeln, Knoblauch und Olivenöl | 90
+Island | Saltfiskur með kartöflum | Gekochter Salzfisch mit Kartoffeln | 40
+USA | Smoked Cod Chowder | Cremige Suppe mit geräuchertem Kabeljau und Kartoffeln | 45
