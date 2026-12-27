@@ -1050,3 +1050,49 @@ Kolumbien | Cayeye | Püree aus grünen Bananen mit Käse | 35
 Kolumbien | Butifarra soledeña | Kleine Rindfleischwürste mit Limette | 60
 Kolumbien | Marranitas | Kochbananenbällchen mit Schweinefleischfüllung | 50
 Kolumbien | Bizcochos de achira | Käsegebäck aus Achira-Stärke | 45
+Kolumbien | Arroz de lisa | Reis mit Meeräsche, im Blatt serviert | 75
+Kolumbien | Viudo de capaz | Flussfisch-Eintopf mit Kochbanane, Maniok und Kartoffeln | 70
+Kolumbien | Cabrito santandereano | Mariniertes Zicklein mit Maniok aus Santander | 150
+Kolumbien | Pepitoria | Reis mit Ziegeninnereien, Ei und Kräutern | 120
+Kolumbien | Carne oreada | Mariniertes, angetrocknetes und gegrilltes Rindfleisch | 240
+Kolumbien | Hormigas culonas | Geröstete Blattschneiderameisen mit Salz | 30
+Kolumbien | Frito pastuso | Gebratenes Schweinefleisch mit Kartoffeln und Mais aus Pasto | 100
+Kolumbien | Ceviche de camarón | Garnelen in Limetten-Tomaten-Sauce mit Crackern | 30
+Kolumbien | Tapao de pescado | Gedämpfter Fisch mit Kochbananen und Maniok | 60
+Kolumbien | Arroz con chipichipi | Reis mit kleinen Venusmuscheln | 50
+Kolumbien | Friche | Gebratenes Ziegenfleisch mit Innereien nach Wayuu-Art | 110
+Kolumbien | Casabe | Knuspriges Fladenbrot aus Maniok | 60
+Kolumbien | Arroz clavado | Reis mit geschmolzenen Käsewürfeln | 35
+Kolumbien | Bistec a caballo | Rindersteak mit Tomaten-Zwiebel-Sauce und Spiegelei | 40
+Kolumbien | Papas chorreadas | Kartoffeln mit Käse-Tomaten-Sauce | 40
+Kolumbien | Sudado de pollo | Geschmortes Huhn mit Kartoffeln in Tomatensauce | 60
+Kolumbien | Pastel de arroz costeño | Reis mit Fleisch und Gemüse, im Blatt gegart | 180
+Kolumbien | Bollo limpio | Gekochte Maisteigrolle im Maisblatt | 75
+Kolumbien | Bollo de mazorca | Gekochte Rolle aus frischem Mais | 75
+Kolumbien | Pastel de garbanzo | Frittierte Teigtasche mit Kichererbsenfüllung | 80
+Kolumbien | Pandeyuca | Käsegebäck aus Maniokstärke | 40
+Kolumbien | Juanvalerios | Kochbananenbällchen mit Schweinegrieben | 50
+Kolumbien | Arepa boyacense | Süßliche Maisfladen mit Frischkäsefüllung | 50
+Kolumbien | Sopa de carantantas | Suppe mit knusprigen Maisfladenstücken | 60
+Kolumbien | Turmada | Kartoffelauflauf mit Käse und Ei | 80
+Kolumbien | Merengón | Baiser mit Sahne und frischen Früchten | 120
+Kolumbien | Manjar blanco | Langsam eingekochte Milchcreme | 150
+Kolumbien | Enyucado | Maniokkuchen mit Kokos und Käse | 75
+Kolumbien | Panelitas de leche | Milchkonfekt mit Panela | 60
+Kolumbien | Caballito de papaya | Grüne Papayastreifen in Panela-Sirup | 75
+Kolumbien | Dulce de plátano | Reife Kochbananen in Zimtsirup | 40
+Kolumbien | Dulce de tomate | Baumtomaten in Sirup | 50
+Kolumbien | Gelatina de pata | Süßes Konfekt aus Rinderfuß-Gelatine | 300
+Kolumbien | Alegrías | Hirsekugeln mit Panela und Kokos | 40
+Kolumbien | Solteritas | Knusprig frittiertes Gebäck mit Creme | 50
+Kolumbien | Garullas | Maisbrötchen mit Käse | 60
+Kolumbien | Pambazas | Rustikale Weizenbrötchen | 120
+Kolumbien | Rosquillas de almidón de yuca | Knusprige Kringel aus Maniokstärke | 50
+Kolumbien | Torta negra colombiana | Dunkler Früchtekuchen mit Wein und Rum | 150
+Kolumbien | Desamargado | Zitrusschalen und Früchte in Sirup | 150
+Kolumbien | Casadillas de coco | Kokosgebäck aus dem Ofen | 50
+Kolumbien | Turrones de ajonjolí | Sesamkrokant mit Panela | 30
+Kolumbien | Galletas griegas | Dünne, gefaltete Knusperkekse | 50
+Kolumbien | Suspiros | Kleine Baisers | 100
+Kolumbien | Flan de coco | Karamellpudding mit Kokos | 80
+Kolumbien | Dulce de uchuvas | Physalis in Sirup | 40
