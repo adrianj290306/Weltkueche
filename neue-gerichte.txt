@@ -16,3 +16,113 @@
 # Häkchen hängen am Namen: Wer ein Gericht umbenennt, muss es neu abhaken.
 # ---------------------------------------------------------------------------
 
+# --- TasteAtlas, Dezember 2026 ---
+
+# Algerien
+Algerien | Couscous algérois | Couscous mit Fleisch, Kichererbsen und Zucchini | 120
+Algerien | Chorba Frik | Tomatensuppe mit grünem Weizenschrot und Kichererbsen | 90
+Algerien | Bourek | Knusprige Teigrollen mit Hackfleischfüllung | 45
+Algerien | Khobz tounes | Saftiger Brösel-Mandel-Kuchen in Sirup | 75
+Algerien | Mbesses | Mürbes Grießbrot aus der Pfanne | 45
+
+# China: Teigtaschen & Co.
+China | Shengjian bao | Gebratene Hefebrötchen mit Schweinefleisch und Brühe | 120
+China | Jiucai hezi | Gebratene Teigtaschen mit Schnittknoblauch und Ei | 60
+China | Zhengjiao | Gedämpfte Teigtaschen mit Schnittknoblauch, Ei und Glasnudeln | 75
+China | Momo | Tibetische Teigtaschen mit Rindfleisch und Zwiebeln | 75
+China | Ye'er ba | Klebreisklöße mit Schwein und Ya Cai, im Blatt gedämpft | 90
+China | Soon kueh | Gedämpfte Reisteigtaschen mit Rettich, Schwein und Shiitake | 90
+China | Bayu shuijiao | Gekochte Teigtaschen mit Makrelenfüllung | 75
+China | Rouyan | Teigtaschen mit Hülle aus Schweinefleisch, in Brühe | 120
+China | Xinchang yu jiao | Taro-Teigtaschen mit Schweinefleisch | 90
+China | Yuanxiao | Gekochte Klebreiskugeln mit Erdnussfüllung | 60
+China | Dalian huoshao | Längliche gebratene Teigtaschen mit Rindfleisch | 60
+China | Shuijianbao | Gebratene Hefetaschen mit Schweinefleisch und Chinakohl | 120
+China | Dan jiao | Eierteigtaschen mit Schwein und Garnelen | 45
+China | Dou sa siu beng | Gebratene Klebreisküchlein mit roter Bohnenpaste | 60
+China | Yau gok | Frittierte Neujahrstaschen mit Erdnuss, Kokos und Sesam | 90
+China | Jiguan jiao | Frittierte Hahnenkamm-Taschen mit Schweinefleisch | 90
+China | Hanyin youzhajiao | Frittierte Reis-Soja-Taschen mit Tofu | 90
+China | Huangmi youzhagao | Frittierte Hirseküchlein mit roter Bohnenfüllung | 90
+China | Wu gok | Frittierte Taro-Taschen mit Schwein und Garnelen | 90
+China | Ham sui gok | Frittierte Klebreistaschen mit herzhafter Schweinefüllung | 90
+China | Zha huntun | Frittierte Wan-Tan mit Schwein und Garnelen | 45
+China | Shuijiao | Gekochte Teigtaschen mit Schweinefleisch und Chinakohl | 75
+China | Zhong shuijiao | Sichuan-Teigtaschen in Chiliöl und süßer Sojasauce | 75
+China | Tang yuan | Klebreiskugeln mit schwarzem Sesam in Ingwersirup | 60
+
+# Süße Brote, Mohnrollen und Weihnachtsgebäck
+Schweden | Kardemommeboller | Geknotete Kardamom-Hefebrötchen | 150
+Schweden | Pepparkakor | Dünne, knusprige Gewürzkekse | 60
+Philippinen | Pan de coco | Hefebrötchen mit süßer Kokosfüllung | 150
+Griechenland | Tsoureki | Oster-Hefezopf mit Mahlep und Mastix | 180
+Griechenland | Vasilopita | Neujahrskuchen mit versteckter Münze | 90
+Griechenland | Melomakarona | Honigkekse mit Orange, Zimt und Walnüssen | 75
+Griechenland | Kourabiedes | Mürbe Mandelkekse in Puderzucker | 60
+Ungarn | Aranygaluska | Goldknödel aus Hefeteig mit Walnüssen und Vanillesauce | 150
+Ungarn | Kalács | Lockerer Hefezopf | 150
+Ungarn | Mákos bejgli | Weihnachtliche Mohnrolle mit marmorierter Kruste | 150
+Frankreich | Praluline | Brioche mit rosa Pralinen | 180
+Frankreich | Gâche vendéenne | Dichte, buttrige Brioche mit Crème fraîche | 180
+Frankreich | Brioche Saint Genix | Savoyer Brioche mit roten Pralinen | 180
+Polen | Chałka | Geflochtener Hefezopf mit Streuseln | 150
+Polen | Babka | Hoher Hefe-Napfkuchen zu Ostern | 150
+Tschechien | Vánočka | Weihnachtlicher Hefezopf mit Mandeln und Rosinen | 180
+Tschechien | Mazanec | Runder Oster-Hefelaib mit Rosinen und Mandeln | 150
+Tschechien | Makový závin | Hefestrudel mit Mohnfüllung | 120
+Italien | Brioche col tuppo | Sizilianische Brioche mit Knopf, ideal zu Granita | 180
+Italien | Colomba pasquale | Ostertaube aus Hefeteig mit Mandelguss | 240
+Italien | Ricciarelli | Weiche Mandelkekse aus Siena | 60
+Italien | Cuccidati | Sizilianische Feigenkekse mit Zuckerguss | 90
+Italien | Strudel ai semi di papavero | Südtiroler Mohnstrudel | 120
+Nicaragua | Cosa de horno | Maisgebäck mit Käse aus dem Ofen | 60
+Portugal | Pão de Deus | Süße Brötchen mit Kokoshaube | 150
+Deutschland | Schneckenkuchen | Kuchen aus gefüllten Hefeschnecken | 120
+Deutschland | Zimtsterne | Mandelsterne mit Zimt und Eiweißguss | 60
+Deutschland | Springerle | Anisgebäck mit geprägten Motiven | 60
+Deutschland | Mohnstollen | Weihnachtsstollen mit Mohnfüllung | 180
+Syrien | Khobz al-Eid al-Souri | Süßes, gewürztes Festtagsbrot | 120
+Armenien | Gata | Süßes Gebäck mit Butter-Zucker-Füllung | 90
+Rumänien | Cozonac | Festlicher Hefezopf mit Nussfüllung | 180
+Rumänien | Cozonac cu mac | Festlicher Hefezopf mit Mohnfüllung | 180
+Rumänien | Pască | Osterkuchen aus Hefeteig mit Quarkfüllung | 150
+Malaysia | Papparoti | Weiches Hefebrötchen mit Kaffeekruste | 120
+Ukraine | Paska | Reich verziertes Osterbrot | 180
+Ukraine | Makivnyk | Hefe-Mohnrolle | 150
+Slowenien | Potica | Hefe-Rollkuchen mit Walnussfüllung | 180
+Slowenien | Makova potica | Hefe-Rollkuchen mit Mohnfüllung | 180
+USA | Banana bread | Saftiger Bananenkuchen aus der Kastenform | 75
+Schweiz | Schoggiweggli | Milchbrötchen mit Schokoladenstückchen | 120
+Schweiz | Hefekranz | Süßer geflochtener Hefekranz | 150
+Russland | Kulich | Hoher Osterkuchen mit Zuckerguss | 180
+Russland | Rulet s makom | Hefe-Mohnrolle | 150
+Kroatien | Pinca | Süßes Osterbrot mit Zitrusschale | 180
+Kroatien | Paprenjaci | Honig-Pfeffer-Kekse mit Prägemuster | 60
+Kroatien | Makovnjača | Hefe-Mohnrolle | 150
+Serbien | Makovnjača | Hefe-Mohnrolle | 150
+Litauen | Aguonų vyniotinis | Hefe-Mohnrolle | 150
+Belarus | Makavy rulet | Hefe-Mohnrolle | 150
+Vereinigtes Königreich | Fruit scone | Scones mit Rosinen oder Sultaninen | 35
+Ecuador | Guaguas de pan | Süße Brotfiguren zu Allerseelen | 120
+
+# Berge und Wintersuppen
+USA | Appalachian Apple Stack Cake | Schichtkuchen mit gewürzter Trockenapfel-Füllung | 120
+Polen | Barszcz z uszkami | Klare Rote-Bete-Suppe mit Pilz-Teigtaschen zu Heiligabend | 150
+
+# Mexiko: Tacos
+Mexiko | Tacos de Carnitas | Tacos mit zartem, knusprigem Schweinefleisch | 180
+Mexiko | Tacos de Barbacoa | Tacos mit langsam gegartem, zerzupftem Fleisch | 240
+Mexiko | Carne Asada Tacos | Tacos mit gegrilltem Rindfleisch und Guacamole | 30
+Mexiko | Tacos de Cochinita Pibil | Tacos mit Achiote-Schwein und roten Zwiebeln | 240
+Mexiko | Tacos de Camarones | Tacos mit Garnelen und Tomate | 25
+Mexiko | Tacos Dorados | Gerollte, knusprig frittierte Tacos | 40
+
+# Weihnachten in Südamerika
+Kolumbien | Natilla | Fester Milchpudding mit Zimt und Panela | 40
+Kolumbien | Buñuelos | Frittierte Käsebällchen | 40
+Ecuador | Pristiños | Frittierte Teigkränze mit Panela-Sirup | 50
+Peru | Panetón | Hoher Weihnachtskuchen mit Rosinen und kandierten Früchten | 240
+Bolivien | Picana navideña | Weihnachtseintopf mit mehreren Fleischsorten und Mais | 180
+Brasilien | Rabanada | Frittierte Brotscheiben mit Zimt und Zucker | 25
+Uruguay | Lechón | Spanferkel aus dem Ofen | 240
+Argentinien | Vitel toné | Kaltes Kalbfleisch in Thunfisch-Kapern-Sauce | 120
