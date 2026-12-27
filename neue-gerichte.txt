@@ -126,3 +126,50 @@ Bolivien | Picana navideña | Weihnachtseintopf mit mehreren Fleischsorten und M
 Brasilien | Rabanada | Frittierte Brotscheiben mit Zimt und Zucker | 25
 Uruguay | Lechón | Spanferkel aus dem Ofen | 240
 Argentinien | Vitel toné | Kaltes Kalbfleisch in Thunfisch-Kapern-Sauce | 120
+
+# --- TasteAtlas Awards 26/27: Top 100 Gerichte ---
++ Puerto Rico | 🇵🇷 | PR | Amerika
+Puerto Rico | Pernil | Knuspriger Schweineschulterbraten mit Knoblauch und Oregano | 240
+Türkei | Kayseri yağlaması | Geschichtete Fladen mit Hackfleischsauce und Joghurt | 90
+Italien | Bigoli con l'anatra | Dicke Nudeln mit Entenragù | 120
+Italien | Panino col polpo | Apulisches Brötchen mit Oktopus | 75
+Italien | Tagliatelle al ragù alla Bolognese | Eiernudeln mit langsam geschmortem Fleischragù | 180
+Italien | Risotto alla Trevigiana | Risotto mit Radicchio aus Treviso | 40
+Italien | Pasta alla gricia | Pasta mit Guanciale, Pecorino und Pfeffer | 25
+Japan | Chutoro nigiri sushi | Nigiri mit mittelfettem Thunfischbauch | 40
+Libanon | Hummus kawarma | Hummus mit gebratenem Lammfleisch | 30
+Vietnam | Bánh mì heo quay | Baguette mit knusprigem Schweinebauch | 90
+Bosnien-Herzegowina | Travnički ćevapi | Hackröllchen nach Travniker Art im Fladenbrot | 40
+Mexiko | Tacos de adobada | Tacos mit Schweinefleisch in roter Chili-Marinade | 40
+Griechenland | Kotopoulo me patates sto fourno | Ofenhuhn mit Zitronenkartoffeln | 90
+Griechenland | Spetsofai | Wurst-Paprika-Pfanne in Tomatensauce | 45
+Frankreich | Poulet rôti | Klassisches Brathähnchen aus dem Ofen | 90
+Äthiopien | Tibs | Gebratene Fleischwürfel mit Zwiebeln und Chili | 30
+Zypern | Souvla | Große Fleischstücke, langsam am Spieß gegrillt | 120
+Finnland | Kanttarellikeitto | Cremige Pfifferlingssuppe | 35
+Russland | Mushroom Julienne | Pilze in Rahmsauce, mit Käse überbacken | 40
+
+# --- TasteAtlas Awards 26/27: Kuchen (Platz 1 bis 45) ---
+Schweden | Jordgubbstårta | Biskuittorte mit Sahne und Erdbeeren | 75
+Portugal | Pão de Ló de Ovar | Biskuitkuchen mit flüssigem Kern | 45
+Tschechien | Valašský frgál | Großer mährischer Hefekuchen mit süßem Belag | 120
+Tschechien | Míša řezy | Schokoschnitten mit Quarkcreme | 75
+Polen | Marcinek | Torte aus vielen dünnen Teigschichten mit Rahmcreme | 150
+Nicaragua | Tres leches cake | Biskuit, getränkt mit dreierlei Milch | 75
+Griechenland | Portokalopita | Orangenkuchen aus Filoteig mit Sirup | 75
+Guatemala | Pastel de banano | Saftiger Bananenkuchen | 70
+Deutschland | Apfelkuchen | Kuchen mit Äpfeln, frisch aus dem Ofen | 75
+Ungarn | Rákóczi túrós | Quarkkuchen mit Baiser und Aprikosenmarmelade | 90
+Österreich | Cremeschnitte | Blätterteig mit Vanillecreme | 75
+Slowenien | Kremna rezina | Bleder Cremeschnitte mit Vanillecreme und Sahne | 90
+Italien | Torta Paradiso | Lockerer Butter-Rührkuchen aus Pavia | 65
+USA | Texas Sheet Cake | Flacher Schokoladenkuchen mit Schokoguss und Nüssen | 45
+USA | Gooey Butter Cake | Klebrig-weicher Butterkuchen aus St. Louis | 70
+
+# --- Weihnachtskuchen der Welt ---
+Japan | Christmas Cake | Biskuittorte mit Sahne und Erdbeeren | 75
+Polen | Piernik | Weihnachtlicher Gewürzkuchen mit Schokoguss | 90
+Australien | Pavlova | Baisertorte mit Sahne und frischen Früchten | 120
+Guyana | Black Fruit Cake | Dunkler Kuchen mit in Rum eingelegten Früchten | 180
+Italien | Panforte di Siena | Dichter Gewürzkuchen mit Mandeln und kandierten Früchten | 60
+Sri Lanka | Love Cake | Grießkuchen mit Cashews und Gewürzen | 90
