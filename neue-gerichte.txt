@@ -392,8 +392,6 @@ Tschechien | Šunkofleky | Nudelauflauf mit Schinken | 60
 Tschechien | Sekaná | Böhmischer Hackbraten | 80
 Tschechien | Jitrnice | Gebratene Brühwurst mit Innereien | 40
 Tschechien | Jelito | Gebratene Blutwurst mit Graupen | 40
-Tschechien | Olomoucké tvarůžky | Olmützer Quargel mit Zwiebeln und Brot | 10
-Tschechien | Pražská šunka | Prager Schinken am Knochen | 240
 Tschechien | Hovězí vývar | Rinderbrühe mit Nudeln | 150
 Tschechien | Krkonošské kyselo | Sauerteigsuppe mit Pilzen und Ei aus dem Riesengebirge | 60
 Tschechien | Dukátové buchtičky | Kleine Dukatenbuchteln mit Vanillesauce | 100
@@ -489,8 +487,6 @@ Bulgarien | Kapama | Schmortopf mit Fleischsorten und Sauerkraut aus Bansko | 24
 Bulgarien | Shkembe chorba | Kuttelsuppe mit Knoblauch und Essig | 180
 Bulgarien | Palneni chushki | Gefüllte Paprika mit Hack und Reis | 90
 Bulgarien | Katmi | Traditionelle Hefepfannkuchen | 60
-Bulgarien | Kiselo mlyako | Bulgarischer Joghurt | 240
-Bulgarien | Lukanka | Flach gepresste, getrocknete Salami | 240
 Bulgarien | Kozunak | Süßes Osterbrot | 180
 Bulgarien | Sirene po shopski | Käse mit Tomate und Ei aus dem Tontopf | 35
 Bulgarien | Chushki byurek | Panierte Paprika mit Käsefüllung | 50
@@ -504,11 +500,9 @@ Bulgarien | Milinki | Kleine Käse-Hefebrötchen | 110
 Bulgarien | Zelnik | Filogebäck mit Spinat oder Kohl | 75
 Bulgarien | Parlenka | Gegrilltes Fladenbrot | 75
 Bulgarien | Supa topcheta | Suppe mit Hackbällchen und Joghurt | 50
-Bulgarien | Banski starets | Getrocknete Wurstspezialität aus Bansko | 240
 Bulgarien | Kyopolou | Püree aus gerösteten Auberginen und Paprika | 60
 Bulgarien | Kashkaval pane | Panierter Kaschkawal-Käse | 20
 Bulgarien | Karnache | Gegrillte Wurstschnecke | 40
-Bulgarien | Elenski but | Luftgetrockneter Schinken aus Elena | 240
 Bulgarien | Vinen kebap | Fleischragout in Rotweinsauce | 100
 Bulgarien | Tas kebap | Schmorgericht mit Fleisch, Zwiebeln und Tomaten | 100
 Bulgarien | Kyufteta po chirpanski | Hackbällchen mit Kartoffeln in Tomatensauce | 75
@@ -563,8 +557,6 @@ Bulgarien | Mlyako s oriz | Milchreis mit Zimt | 40
 Bulgarien | Krem karamel | Karamellpudding | 75
 Bulgarien | Oshav | Kompott aus Trockenfrüchten | 40
 Bulgarien | Sladko ot rozi | Konfitüre aus Rosenblättern | 60
-Bulgarien | Boza | Süßliches, leicht vergorenes Getreidegetränk | 240 | na
-Bulgarien | Ayran | Kaltes Joghurtgetränk mit Salz | 5 | na
 
 # Belarus
 Belarus | Khaladnik | Kalte Rote-Bete-Suppe mit Kefir und Ei | 40
@@ -585,7 +577,6 @@ Belarus | Borshch | Rote-Bete-Suppe mit Schmand | 90
 Belarus | Salyanka | Säuerliche Suppe mit Fleisch, Gurken und Zitrone | 75
 Belarus | Kutsya | Getreidespeise mit Honig, Mohn und Trockenfrüchten | 75
 Belarus | Kulaha | Dicke Süßspeise aus Beeren und Mehl | 40
-Belarus | Kisel | Warmes, angedicktes Beerengetränk | 25 | na
 Belarus | Zhur | Saure Hafersuppe | 60
 Belarus | Zatsirka | Milchsuppe mit Mehlklümpchen | 25
 Belarus | Polivka | Getreidesuppe mit Gemüse | 60
@@ -617,10 +608,8 @@ Belarus | Sup z harbuza | Cremige Kürbissuppe | 45
 Belarus | Harbuz marynavany | Sauer eingelegter Kürbis | 40
 Belarus | Rahu u harbuze | Ragout, im Kürbis gebacken | 100
 Belarus | Hrybnaya ikra | Pilzkaviar: fein gehackte Pilze mit Zwiebeln | 40
-Belarus | Klinkovy syr | Traditioneller keilförmig gepresster Quarkkäse | 240
 Belarus | Syrnitsa | Quarkauflauf | 60
 Belarus | Zhytni khleb | Roggen-Sauerteigbrot | 240
-Belarus | Palyandvitsa | Luftgetrocknete Schweinelende | 240
 Belarus | Vantrabyanka | Wurst aus Innereien | 150
 Belarus | Syalyanskaya kaubasa | Bauernwurst mit Knoblauch | 100
 Belarus | Svinyya nozhki z fasollyu | Schweinefüße mit Bohnen | 180
@@ -654,11 +643,410 @@ Belarus | Lazanki pa-litsvinsku z syram | Nudelflecken mit Käse nach litwinisch
 Belarus | Kanfityur z ahrestu | Stachelbeerkonfitüre | 50
 Belarus | Ayernyya tsukaty | Kandierte Kalmuswurzel | 120
 Belarus | Hrushy u myodze pa-radzivilausku | Birnen in Honig nach Radziwill-Art | 50
-Belarus | Khlebny kvas | Vergorenes Brotgetränk | 240 | na
-Belarus | Burachny kvas | Vergorenes Rote-Bete-Getränk | 240 | na
-Belarus | Rauhenya | Traditionelles Malzgetränk | 240 | na
-Belarus | Byarozavik | Getränk aus Birkensaft | 10 | na
-Belarus | Klyanovik | Getränk aus Ahornsaft | 10 | na
-Belarus | Myadukha | Honigwein | 240 | wine
-Belarus | Zbitsen | Heißes Honig-Gewürz-Getränk | 25 | na
-Belarus | Krambambulya | Honig-Gewürz-Likör | 40 | other
+
+# --- Länderlisten: Senegal, Bosnien-Herzegowina, Guatemala, Mosambik, China, Kolumbien ---
+# (nur Kochbares: ohne Getränke, Käse, Schinken und Knabberkram)
+
+# Senegal
+Senegal | Sandwich dibi | Baguette mit gegrilltem Lammfleisch, Zwiebeln und Senf | 45
+Senegal | Tapalapa garni | Dichtes Tapalapa-Brot mit würziger Fleischfüllung | 40
+Senegal | Fataya à la viande | Frittierte Teigtaschen mit Hackfleisch | 75
+Senegal | Pastels à la viande | Kleine frittierte Teigtaschen mit Fleisch und Tomatensauce | 75
+Senegal | Pastels aux crevettes | Frittierte Teigtaschen mit Garnelen | 75
+Senegal | Boulettes de poisson | Fischbällchen in Tomatensauce | 60
+Senegal | Croquettes de poisson | Panierte Fischkroketten | 50
+Senegal | Accras de crevettes | Frittierte Garnelenkrapfen | 40
+Senegal | Brochettes de bœuf | Gegrillte Rindfleischspieße | 40
+Senegal | Brochettes de foie | Gegrillte Leberspieße | 35
+Senegal | Gésiers braisés | Geschmorte Geflügelmägen in Sauce | 90
+Senegal | Foie grillé à l'oignon | Gebratene Leber mit Zwiebeln | 25
+Senegal | Poulet braisé | Mariniertes Huhn vom Grill | 75
+Senegal | Merguez grillées | Scharfe Lammwürste vom Grill | 20
+Senegal | Nems sénégalais | Frittierte Reispapierrollen mit Fleisch und Glasnudeln | 60
+Senegal | Beignets salés au thon | Herzhafte Thunfischkrapfen | 40
+Senegal | Salade de niébé | Salat aus Augenbohnen mit Tomate und Limette | 60
+Senegal | Pain omelette | Baguette mit Omelett und Zwiebeln | 15
+Senegal | Pain au foie | Baguette mit gebratener Leber und Zwiebeln | 30
+Senegal | Huîtres grillées de Casamance | Gegrillte Austern mit Limette aus der Casamance | 25
+Senegal | Calamars grillés | Gegrillter Tintenfisch mit Knoblauch | 30
+Senegal | Crevettes grillées | Gegrillte Garnelen mit Limette | 25
+Senegal | Fondé | Brei aus Hirsekügelchen mit Sauermilch | 40
+Senegal | Mbouraké | Süße Mischung aus gerösteten Erdnüssen und Hirse | 30
+Senegal | Cinq centimes | Weiche Erdnusskekse | 35
+Senegal | Dougoub | Frittierte Hirsekrapfen | 45
+Senegal | Galettes de mil | Hirsepfannkuchen | 40
+Senegal | Pain tapalapa | Dichtes Brot aus Weizen und Hirse | 180
+Senegal | Maïs grillé | Maiskolben vom Grill | 20
+Senegal | Bouillie de mil | Hirsebrei mit Erdnüssen | 30
+Senegal | Bouillie de maïs | Süßer Maisbrei | 30
+Senegal | Crème de mil | Feine Hirsecreme mit Milch | 30
+Senegal | Confiture de bissap | Konfitüre aus Hibiskusblüten | 60
+
+# Bosnien-Herzegowina
+Bosnien-Herzegowina | Bamija | Okraschoten mit Fleisch in Tomatensauce | 90
+Bosnien-Herzegowina | Tarhana čorba | Suppe aus getrocknetem, fermentiertem Teig | 35
+Bosnien-Herzegowina | Čorba od kuhanog mesa | Suppe mit gekochtem Rindfleisch und Gemüse | 120
+Bosnien-Herzegowina | Hadžijski ćevap | Fleischwürfel mit Pilzen, im Päckchen geschmort | 90
+Bosnien-Herzegowina | Pljeskavica | Großes gegrilltes Hacksteak mit Ajvar | 35
+Bosnien-Herzegowina | Punjene paprike | Gefüllte Paprika in Tomatensauce | 90
+Bosnien-Herzegowina | Sarma | Sauerkrautrouladen mit Hack und Reis | 150
+Bosnien-Herzegowina | Burek | Gerollte Teigpastete mit Hackfleisch | 90
+Bosnien-Herzegowina | Zeljanica | Teigpastete mit Spinat und Käse | 90
+Bosnien-Herzegowina | Kljukuša | Gebackener Kartoffelkuchen mit Knoblauchrahm | 70
+Bosnien-Herzegowina | Kvrguša | Hähnchenstücke, im Teig gebacken, mit Rahm | 80
+Bosnien-Herzegowina | Tikvenjača | Teigpastete mit Kürbis | 85
+Bosnien-Herzegowina | Maslenica | Geschichtete Teigpastete mit Kajmak oder Rahm | 80
+Bosnien-Herzegowina | Čimbur | Eier mit Tomaten und Zwiebeln | 20
+Bosnien-Herzegowina | Janjetina na ražnju | Lamm vom Drehspieß | 300
+Bosnien-Herzegowina | Baklava | Teigschichten mit Walnüssen in Sirup | 120
+Bosnien-Herzegowina | Ružice | Gerolltes Rosengebäck mit Nüssen | 75
+Bosnien-Herzegowina | Gurabije | Mürbe Butterkekse | 40
+Bosnien-Herzegowina | Šape | Bärentatzen: mürbe Nusskekse | 45
+Bosnien-Herzegowina | Rahat lokum | Weiches Konfekt mit Rosenaroma | 90
+Bosnien-Herzegowina | Klepe | Bosnische Teigtaschen mit Hack und Knoblauchjoghurt | 75
+Bosnien-Herzegowina | Mantije | Kleine gebackene Fleischteigtaschen | 90
+Bosnien-Herzegowina | Grah | Bohneneintopf mit Rauchfleisch | 120
+Bosnien-Herzegowina | Buranija | Grüne Bohnen mit Fleisch | 75
+Bosnien-Herzegowina | Ćufte | Hackbällchen in Tomatensauce | 60
+Bosnien-Herzegowina | Musaka | Kartoffel-Hack-Auflauf | 90
+Bosnien-Herzegowina | Pura | Bosnischer Maisbrei mit Käse | 35
+Bosnien-Herzegowina | Cicvara | Cremiger Maisbrei mit Käse und Kajmak | 30
+Bosnien-Herzegowina | Popara | Brotspeise mit Käse und Butter | 15
+Bosnien-Herzegowina | Somun | Weiches Fladenbrot | 120
+Bosnien-Herzegowina | Pastrmka na žaru | Gegrillte Forelle | 30
+Bosnien-Herzegowina | Kalja | Weißkohleintopf mit Fleisch | 110
+Bosnien-Herzegowina | Đuveč | Ofengemüse mit Reis und Fleisch | 90
+Bosnien-Herzegowina | Keške | Lange gerührter Weizenbrei mit Fleisch | 180
+Bosnien-Herzegowina | Pilav | Reispfanne mit Fleisch und Möhren | 60
+Bosnien-Herzegowina | Topa | Warmer Käse-Butter-Dip mit Ei | 20
+Bosnien-Herzegowina | Buredžici | Kleine Bureks mit Knoblauchrahm | 90
+Bosnien-Herzegowina | Voljnača | Geschichtete Teigpastete mit herzhafter Füllung | 80
+Bosnien-Herzegowina | Prijesnac | Käse-Ei-Kuchen aus dem Ofen | 60
+Bosnien-Herzegowina | Proha | Maisbrot mit Käse | 50
+Bosnien-Herzegowina | Pogača | Rundes Festtagsbrot | 120
+Bosnien-Herzegowina | Peksimeti | Frittierte Teigkissen | 75
+Bosnien-Herzegowina | Lokum-čorba | Suppe mit kleinen Teigstückchen | 60
+Bosnien-Herzegowina | Sarajevska čorba | Cremige Fleisch-Gemüse-Suppe aus Sarajevo | 90
+Bosnien-Herzegowina | Pače | Fleischsülze mit Knoblauch | 240
+Bosnien-Herzegowina | Teleća čorba | Kalbfleischsuppe mit Gemüse | 100
+Bosnien-Herzegowina | Škembići | Kutteln in würziger Sauce | 180
+Bosnien-Herzegowina | Jahnija | Geschmortes Fleisch mit Zwiebeln | 120
+Bosnien-Herzegowina | Pirjan od repe | Schmorgericht mit Rüben | 80
+Bosnien-Herzegowina | Sataraš | Geschmorte Paprika, Tomaten und Zwiebeln | 40
+Bosnien-Herzegowina | Ražnjići | Gegrillte Fleischspieße | 40
+Bosnien-Herzegowina | Đulbastija | Geschmorte dünne Fleischscheiben | 80
+Bosnien-Herzegowina | Teletina ispod sača | Kalbfleisch mit Kartoffeln unter der Glutglocke | 180
+Bosnien-Herzegowina | Šiš-ćevap | Spieße mit Fleisch und Zwiebeln | 50
+Bosnien-Herzegowina | Šaran na žaru | Gegrillter Karpfen | 45
+Bosnien-Herzegowina | Imam-bajildi | Gefüllte Aubergine mit Zwiebeln und Tomate | 80
+Bosnien-Herzegowina | Puračka ćaska | Traditionelles Schmorgericht mit Fleisch und Gemüse | 90
+Bosnien-Herzegowina | Ajvar | Aufstrich aus gerösteten Paprika | 120
+Bosnien-Herzegowina | Turšija | Sauer eingelegtes Mischgemüse | 45
+Bosnien-Herzegowina | Červiš | Gebundenes Hühnerfleischgericht | 70
+Bosnien-Herzegowina | Tufahije | Gekochte Äpfel mit Walnussfüllung und Sahne | 60
+Bosnien-Herzegowina | Hurmašice | Sirupgetränktes Mürbegebäck | 70
+Bosnien-Herzegowina | Kadaif | Engelshaar mit Walnüssen in Sirup | 75
+Bosnien-Herzegowina | Tulumba | Frittiertes Spritzgebäck in Sirup | 60
+Bosnien-Herzegowina | Sutlijaš | Milchreis mit Zimt | 45
+Bosnien-Herzegowina | Šampita | Biskuit mit hoher Baisercreme | 80
+Bosnien-Herzegowina | Krempita | Blätterteig mit Vanillecreme | 80
+Bosnien-Herzegowina | Jabukovača | Gerollte Teigpastete mit Äpfeln | 80
+Bosnien-Herzegowina | Halva | Mehlhalva mit Butter und Zucker | 40
+Bosnien-Herzegowina | Halvapita | Teigblätter mit Halvafüllung | 75
+Bosnien-Herzegowina | Lutma | Sirupgetränkter Kuchen | 75
+Bosnien-Herzegowina | Rahvanija | Saftiger Grießkuchen in Sirup | 65
+Bosnien-Herzegowina | Medeni lokumi | Weiches Honiggebäck | 60
+Bosnien-Herzegowina | Ruske kape | Biskuittörtchen mit Creme, Schokolade und Kokos | 90
+Bosnien-Herzegowina | Breskvice | Gefüllte Kekse in Pfirsichform | 90
+Bosnien-Herzegowina | Čupavci | Kuchenwürfel mit Schokolade und Kokos | 70
+Bosnien-Herzegowina | Oblatne | Waffelblätter mit Nuss-Schoko-Creme | 50
+Bosnien-Herzegowina | Ćetenija | Fein gezogene Zucker-Mehl-Fäden | 120
+Bosnien-Herzegowina | Rešedija | Süßspeise aus Speisestärke und Butter | 40
+Bosnien-Herzegowina | Muhalebija | Milchpudding mit Rosenwasser | 35
+Bosnien-Herzegowina | Paluza | Fruchtpudding mit Walnüssen | 35
+Bosnien-Herzegowina | Zerde | Süßer Safranreis | 45
+Bosnien-Herzegowina | Slatko od dunja | In Sirup gekochte Quitten | 75
+Bosnien-Herzegowina | Mostarski sevdidžan | Sirupgetränkter Kuchen aus Mostar | 70
+Bosnien-Herzegowina | Smokvara | Gebäck mit Nüssen und süßem Sirup | 65
+
+# Guatemala
+Guatemala | Hilachas | Zerzupftes Rindfleisch in Tomaten-Chili-Sauce | 120
+Guatemala | Fiambre | Großer Festtagssalat mit Wurst und eingelegtem Gemüse zu Allerheiligen | 180
+Guatemala | Tamales colorados | Maisteig mit Fleisch und roter Sauce im Bananenblatt | 180
+Guatemala | Chuchitos | Kleine feste Tamales mit Fleischfüllung | 120
+Guatemala | Enchiladas | Knusprige Tortillas mit Fleisch, Roter Bete und Ei | 60
+Guatemala | Rellenitos | Kochbananenbällchen mit süßer Bohnenfüllung | 60
+Guatemala | Subanik | Fleisch in Chilisauce, im Blatt gedämpft | 150
+Guatemala | Pulique | Huhn in angedickter Mais-Gewürz-Sauce | 90
+Guatemala | Revolcado | Schweinekopf und Innereien in Tomatensauce | 180
+Guatemala | Tapado | Meeresfrüchtesuppe mit Kokosmilch und Kochbanane | 60
+Guatemala | Caldo de res | Rindfleischsuppe mit Mais und Gemüse | 150
+Guatemala | Garnachas | Kleine Tortillas mit Hack, Kohl und Sauce | 45
+Guatemala | Dobladas | Gefüllte, frittierte Maistaschen | 50
+Guatemala | Shucos | Hotdog mit Guacamole, Kohl und Wurst vom Grill | 25
+Guatemala | Yuca con chicharrón | Maniok mit knusprigem Schweinefleisch | 80
+Guatemala | Chiles rellenos | Gefüllte Paprikaschoten im Eimantel | 80
+Guatemala | Tortitas de carne | Kleine gebratene Hackküchlein | 35
+Guatemala | Pacayas envueltas | Palmblüten im Eimantel mit Tomatensauce | 50
+Guatemala | Plátanos en mole | Kochbananen in Schokoladen-Chili-Sauce | 60
+Guatemala | Gallo en chicha | Hahn in vergorenem Fruchtsud mit Gewürzen | 180
+Guatemala | Saq'ik | Huhn in heller Sauce aus Mais und Samen | 90
+Guatemala | Quichom | Würziges Fleischgericht in roter Chilisauce | 90
+Guatemala | Pinol de Rabinal | Huhn in Sauce aus geröstetem Mais | 100
+Guatemala | Caldo de pata | Rinderfußsuppe mit Gemüse | 210
+Guatemala | Caldo de gallina criolla | Suppe vom Landhuhn mit Gemüse | 150
+Guatemala | Caldo de mariscos | Meeresfrüchtesuppe | 60
+Guatemala | Caldo chirín | Fisch- und Meeresfrüchtesuppe vom Atitlán-See | 60
+Guatemala | Caldo de habas | Suppe aus Dicken Bohnen | 60
+Guatemala | Caldo de chaya | Suppe aus Chaya-Blättern | 35
+Guatemala | Chanfaina | Innereien in würziger Sauce | 100
+Guatemala | Chirmol de cerdo | Schweinefleisch in Sauce aus gerösteten Tomaten | 80
+Guatemala | Carne con miltomate | Fleisch in grüner Tomatillo-Sauce | 100
+Guatemala | Pollo en crema con loroco | Huhn in Rahmsauce mit Loroco-Blüten | 60
+Guatemala | Chumbimba frita | Ganzer frittierter Süßwasserfisch | 35
+Guatemala | Pescado en amarillo | Fisch in gelber Gewürzsauce | 50
+Guatemala | Escabeche de pescado | Gebratener Fisch in Essig-Gemüse-Sud | 60
+Guatemala | Camarones con chipilín | Garnelen mit Chipilín-Blättern | 35
+Guatemala | Ceviche de panza | Salat aus gekochten Kutteln mit Limette | 180
+Guatemala | Piloyada antigueña | Salat aus roten Bohnen mit Wurst aus Antigua | 120
+Guatemala | Salpicón de res | Gehacktes Rindfleisch mit Minze, Radieschen und Limette | 90
+Guatemala | Frijoles blancos con carne | Weiße Bohnen mit Fleisch | 150
+Guatemala | Patín | Kleine Fische in Tomatensauce, im Blatt serviert | 50
+Guatemala | Chilaquilas de güisquil | Chayotescheiben mit Käsefüllung im Eimantel | 60
+Guatemala | Boxboles | Mit Maisteig gefüllte Kürbisblätter | 75
+Guatemala | Tamales negros | Süßliche Tamales mit Mole | 180
+Guatemala | Tamalitos de chipilín | Kleine Tamales mit Chipilín-Blättern | 90
+Guatemala | Tamalitos de elote | Süße Tamales aus frischem Mais | 80
+Guatemala | Chepes | Tamales mit schwarzen Bohnen | 90
+Guatemala | Tascales | Maisfladen vom Blech | 45
+Guatemala | Tamalitos de cambray | Süße rosa Tamales mit Rosinen | 90
+Guatemala | Tayuyos | Maisfladen mit Bohnenfüllung | 45
+Guatemala | Empanadas de loroco con requesón | Maistaschen mit Loroco und Frischkäse | 60
+Guatemala | Tacos dorados | Gerollte, knusprig frittierte Tortillas mit Fleisch | 50
+Guatemala | Panes con pollo | Brötchen mit geschmortem Huhn | 70
+Guatemala | Panes con pierna | Brötchen mit Schweinebraten | 150
+Guatemala | Chicharrones de Barberena | Frittiertes Schweinefleisch aus Barberena | 90
+Guatemala | Longanizas | Gebratene, gewürzte Schweinewürste | 25
+Guatemala | Machuca de plátano | Gestampfte Kochbananen mit Kokos-Fisch-Suppe | 75
+Guatemala | Arroz con frijoles y coco | Reis mit Bohnen und Kokosmilch | 75
+Guatemala | Darasa | Tamales aus grüner Banane nach Garífuna-Art | 100
+Guatemala | Flor de izote con huevo | Yucca-Blüten mit Ei | 25
+Guatemala | Chufles sudados | Gedünstete Chufle-Blütenknospen mit Tomate | 40
+Guatemala | Berros al chirmol | Brunnenkresse mit Tomatensauce | 25
+Guatemala | Güicoyitos rellenos de carne | Kleine Kürbisse mit Hackfüllung | 65
+Guatemala | Elotes locos | Maiskolben mit Mayonnaise, Ketchup und Käse | 25
+Guatemala | Tortas de bledo | Küchlein aus Amarantblättern und Ei | 30
+Guatemala | Champurradas | Große knusprige Sesamkekse | 50
+Guatemala | Pan de coco | Kokosbrötchen | 120
+Guatemala | Quesadillas de Zacapa | Käsekuchen aus Reismehl mit Sesam | 60
+Guatemala | Buñuelos | Frittierte Teigbällchen in Gewürzsirup | 50
+Guatemala | Torrejas | Gebackenes Eibrot in Sirup | 45
+Guatemala | Molletes | Gefüllte süße Brötchen in Sirup | 60
+Guatemala | Hojuelas | Dünne frittierte Teigblätter mit Honig | 45
+Guatemala | Arroz con leche | Milchreis mit Zimt | 40
+Guatemala | Chancletas de güisquil | Süß gefüllte, überbackene Chayote | 70
+Guatemala | Empanadas de leche | Teigtaschen mit Milchcreme | 70
+Guatemala | Manjar de maíz | Süße Maiscreme | 35
+Guatemala | Jocotes en miel | Jocote-Früchte in Sirup | 75
+Guatemala | Higos en miel | Feigen in Sirup | 90
+Guatemala | Ayote en dulce | Kürbis in Panela-Sirup | 70
+Guatemala | Camote en dulce | Süßkartoffeln in Sirup | 60
+Guatemala | Chilacayote cristalizado | Kandierter Feigenblattkürbis | 180
+Guatemala | Dulce de garbanzo | Kichererbsen in Panela-Sirup | 120
+Guatemala | Canillitas de leche | Milchkonfekt-Stangen | 60
+Guatemala | Colochos de guayaba | Gerolltes Guavenkonfekt | 90
+Guatemala | Cocadas | Kokosmakronen | 45
+Guatemala | Nuégados | Frittierte Teigbällchen mit Zuckerglasur | 50
+Guatemala | Melcochas | Gezogenes Panela-Karamell | 60
+Guatemala | Huevos chimbos | Gebackene Eigelbmasse in Sirup | 60
+Guatemala | Espumillas | Kleine Baisers | 100
+Guatemala | Pepitorias | Kürbiskernkrokant | 30
+Guatemala | Marquesote | Luftiger, trockener Biskuitkuchen | 55
+
+# Mosambik
+Mosambik | Mucapata | Reis mit Mungbohnen und Kokosmilch | 60
+Mosambik | Xima | Fester Maisbrei | 30
+Mosambik | Camarão com piri-piri | Garnelen in scharfer Chilisauce | 30
+Mosambik | Galinha cafreal | Gegrilltes Huhn in Kräuter-Gewürz-Marinade | 75
+Mosambik | Xiguinha | Maniok mit Blattgemüse, Erdnuss und Kokos | 60
+Mosambik | Badjias | Frittierte Bohnenbällchen | 45
+Mosambik | Chamussas | Frittierte, würzig gefüllte Teigdreiecke | 75
+Mosambik | Peixe grelhado | Gegrillter Fisch mit Limette | 35
+Mosambik | Guisado de caranguejo | Krebseintopf | 60
+Mosambik | Caril de amendoim | Curry mit Erdnusssauce und Huhn | 70
+Mosambik | Abóbora com coco | Kürbis in Kokosmilch | 40
+Mosambik | Arroz de coco | Reis, in Kokosmilch gekocht | 35
+Mosambik | Lagosta grelhada | Gegrillte Languste mit Knoblauchbutter | 35
+Mosambik | Lulas grelhadas | Gegrillter Tintenfisch | 30
+Mosambik | Quiabo com camarão | Okra mit Garnelen | 45
+Mosambik | Matapa com caranguejo | Maniokblätter mit Krebs, Erdnuss und Kokos | 90
+Mosambik | Pão com badjias | Brötchen mit frittierten Bohnenbällchen | 50
+Mosambik | Bolo de mandioca | Maniokkuchen mit Kokos | 75
+Mosambik | Doce de amendoim | Erdnusskrokant | 30
+Mosambik | Patanicuas | Traditionelles frittiertes Gebäck mit Kokos | 45
+Mosambik | Mandioca cozida | Gekochter Maniok | 35
+Mosambik | Feijão nhemba | Geschmorte Augenbohnen | 80
+Mosambik | Caril de garoupa e camarão | Curry mit Zackenbarsch und Garnelen | 50
+Mosambik | Matapa com camarão | Maniokblätter mit Garnelen, Erdnuss und Kokos | 80
+Mosambik | Matapa com caracóis | Maniokblätter mit Schnecken, Erdnuss und Kokos | 100
+Mosambik | Peixe pende cozido | Gekochter Buntbarsch in Gemüsesud | 45
+Mosambik | Chicoa com coco | Fisch in Kokossauce | 45
+Mosambik | Peixe com tomate | Fisch in Tomatensauce | 40
+Mosambik | Lulas recheadas | Gefüllte Tintenfischtuben | 75
+Mosambik | Lulas guisadas | Geschmorter Tintenfisch | 60
+Mosambik | Amêijoas com tomate | Venusmuscheln in Tomatensauce | 35
+Mosambik | Arroz de garoupa da Ilha | Reis mit Zackenbarsch von der Ilha de Moçambique | 60
+Mosambik | Arroz de mariscos | Reis mit Meeresfrüchten | 60
+Mosambik | Sopa de mariscos | Meeresfrüchtesuppe | 50
+Mosambik | Camarão tigre assado | Gegrillte Tigergarnelen | 30
+Mosambik | Camarão frito | Gebratene Garnelen mit Knoblauch | 25
+Mosambik | Lagostins grelhados | Gegrillte Kaisergranate | 30
+Mosambik | Bifes de atum | Gebratene Thunfischsteaks | 25
+Mosambik | Nhangana | Bohnenblätter mit Erdnuss und Garnelen | 60
+Mosambik | Nkongue | Würziges Schmorgericht mit Innereien | 150
+Mosambik | Mutxutxo de peixe fresco | Würziger Eintopf mit frischem Fisch | 50
+Mosambik | Caril de repolho | Weißkohlcurry | 40
+Mosambik | Refogado de mandioca com chouriço | Maniokpfanne mit Chouriço | 50
+Mosambik | Mandioca frita | Frittierter Maniok | 45
+Mosambik | Lumíneo de madumbe com peixe-pedra | Taro-Eintopf mit gebratenem Fisch | 70
+Mosambik | Chima de arroz | Fester Brei aus Reismehl | 30
+Mosambik | Tihove | Eintopf aus Mais, Bohnen und Erdnüssen | 120
+Mosambik | Cacana com amendoim | Bitteres Blattgemüse in Erdnusssauce | 50
+Mosambik | M'boa | Kürbisblätter mit Garnelen und Erdnuss | 50
+Mosambik | Ntolilo | Gedünstetes Blattgemüse mit Zwiebeln | 30
+Mosambik | Matapa siri-siri | Matapa aus Strandportulak mit Cashews und Kokos | 75
+Mosambik | Mucuane com papaia | Blattgemüse mit Papaya und Garnelen in Kokosmilch | 60
+Mosambik | Caracata | Fester Brei aus Maniokmehl | 30
+Mosambik | Djampa | Reis oder Mais mit Bohnen | 80
+Mosambik | Arroz n'tsoro | Traditionelles Reisgericht | 35
+Mosambik | Nikhotonkoro | Dicker Brei aus Mais und Bohnen | 100
+Mosambik | Nimino | Fischtopf mit Gemüse | 60
+Mosambik | Sopa de mandioca | Manioksuppe mit Gemüse | 50
+Mosambik | Caldeirada de cabrito | Ziegeneintopf mit Kartoffeln | 130
+Mosambik | Feijoada moçambicana | Bohneneintopf mit Fleisch und Wurst | 150
+Mosambik | Chacuti de galinha | Huhn in gerösteter Kokos-Gewürz-Sauce | 80
+Mosambik | Caril de porco | Schweinefleischcurry | 80
+Mosambik | Tocossado de carne | Säuerlicher Fleischeintopf mit Tomate | 100
+Mosambik | Tocossado de galinha | Säuerlicher Hühnereintopf mit Tomate | 70
+Mosambik | Mwalaku ofumariya | Huhn mit Raucharoma | 90
+Mosambik | Sarapatel | Scharf-saures Ragout aus Schwein und Innereien | 120
+Mosambik | Caril de castanha de caju | Curry mit Cashewkernen | 50
+Mosambik | Tocossado de peixe | Säuerlicher Fischeintopf mit Tomate | 45
+Mosambik | Caril de caranguejo | Krebscurry | 60
+Mosambik | Caril de polvo | Oktopuscurry | 100
+Mosambik | Caril de lulas com coco | Tintenfischcurry mit Kokosmilch | 50
+Mosambik | Fofos de arroz | Frittierte Reisbällchen mit Garnelen | 50
+Mosambik | Bolo Polana | Kuchen aus Cashews und Kartoffeln | 80
+Mosambik | Sanavas | Kleine Reis-Kokos-Pfannkuchen | 60
+Mosambik | Lifete | Süße Kugeln aus Erdnuss und Mais | 40
+Mosambik | Catikalangu | Traditioneller gebackener Kuchen | 70
+Mosambik | Bolos de arroz de quitambula | Frittierte Reisküchlein | 50
+Mosambik | Bebinca | Schichtkuchen mit Kokosmilch und Eigelb | 150
+Mosambik | Doce de mandioca | Süßer Maniok mit Zimt | 60
+Mosambik | Doce de papaia | Papayakonfitüre | 60
+Mosambik | Doce de abóbora | Süßer Kürbis mit Kokos | 60
+Mosambik | Doce de tomate | Tomatenkonfitüre | 70
+Mosambik | Bolo de café do Ibo | Kaffeekuchen von der Insel Ibo | 60
+Mosambik | Bolo de banana | Bananenkuchen | 65
+Mosambik | Prego no pão | Brötchen mit Rindersteak und Zwiebeln | 25
+Mosambik | Pãozinho | Kleine Weizenbrötchen | 120
+Mosambik | Rissóis de camarão | Panierte Teigtaschen mit Garnelen | 80
+Mosambik | Cabrito à moçambicana | Würzig geschmorte Ziege | 130
+Mosambik | Caril de cabrito | Ziegencurry | 130
+Mosambik | Doce de castanha de caju | Cashewkonfekt | 45
+
+# China
+China | Gongbao jiding | Kung Pao: Huhn mit Erdnüssen und getrockneten Chilis | 30
+China | Congyou bing | Knusprige Fladen mit Frühlingszwiebeln | 60
+China | Yangzhou chaofan | Gebratener Reis mit Garnelen, Schinken und Ei | 25
+China | Yuxiang qiezi | Auberginen in scharf-süßsaurer Knoblauchsauce | 35
+China | Shizitou | Löwenkopf: große geschmorte Schweinefleischbällchen | 100
+China | Kaochuan | Gegrillte Fleischspieße mit Kreuzkümmel und Chili | 45
+China | Youtiao | Frittierte Teigstangen zum Frühstück | 150
+China | Mantou | Gedämpfte Hefebrötchen | 100
+China | Zongzi | Gefüllter Klebreis im Bambusblatt | 180
+China | Yuebing | Mondkuchen mit süßer Füllung und Salzeigelb | 120
+China | Jiaoyan xia | Knusprige Garnelen mit Salz und Pfeffer | 30
+China | Yanju ji | In heißem Salz gegartes Huhn | 100
+China | Yuxiang rousi | Schweinefleischstreifen in scharf-süßsaurer Sauce | 30
+China | Ziran yangrou | Gebratenes Lamm mit Kreuzkümmel | 30
+China | Congbao niurou | Rindfleisch mit Frühlingszwiebeln aus dem Wok | 25
+China | Shuizhu niurou | Rindfleisch in scharfer Chilibrühe | 45
+China | Shuizhu yu | Fischfilet in scharfer Chilibrühe | 45
+China | Ganbian sijidou | Trocken gebratene grüne Bohnen mit Chili und Hack | 25
+China | Hongshao doufu | Geschmorter Tofu in Sojasauce | 30
+China | Chongqing xiaomian | Scharfe Nudelsuppe aus Chongqing | 35
+China | Guilin mifen | Reisnudeln mit Fleisch, Erdnüssen und eingelegtem Gemüse | 60
+China | Jiaohua ji | Bettlerhuhn: im Lotusblatt und Teigmantel gebacken | 210
+China | Sanbei ji | Drei-Tassen-Huhn mit Sojasauce, Reiswein und Basilikum | 40
+China | Zui ji | Betrunkenes Huhn: in Reiswein mariniert, kalt serviert | 60
+China | Dezhou paji | Geschmortes ganzes Huhn aus Dezhou | 180
+China | Nanjing yanshui ya | Gepökelte, pochierte Ente aus Nanjing | 120
+China | Songshu guiyu | Eichhörnchenfisch: knuspriger Mandarinfisch, süßsauer | 60
+China | Xihu cuyu | Westsee-Fisch in süßsaurer Essigsauce | 40
+China | Suancai yu | Fischsuppe mit eingelegtem Senfkohl | 45
+China | Duojiao yutou | Gedämpfter Fischkopf mit gehackten Chilis | 35
+China | Congshao haishen | Geschmorte Seegurke mit Lauch | 60
+China | Fo tiao qiang | Buddha springt über die Mauer: edle Meeresfrüchtesuppe | 360
+China | Meicai kourou | Schweinebauch mit eingelegtem Senfgemüse | 150
+China | Zhurou dun fentiao | Schweinefleischeintopf mit Glasnudeln | 90
+China | Dongbei luandun | Nordostchinesischer Eintopf mit Rippchen und Gemüse | 100
+China | Guobaorou | Knuspriges süßsaures Schweinefleisch aus Nordostchina | 40
+China | Xiaoji dun mogu | Hühnereintopf mit Pilzen | 80
+China | Di san xian | Kartoffel, Aubergine und Paprika aus dem Wok | 35
+China | Fuqi feipian | Rindfleisch und Innereien in Chiliöl | 120
+China | Koushui ji | Kaltes Huhn in Chiliöl-Sauce | 50
+China | Congyou banmian | Nudeln mit Frühlingszwiebelöl | 25
+China | Roujiamo | Fladenbrot mit geschmortem, gehacktem Schweinefleisch | 180
+China | Daoxiaomian | Messergeschnittene Nudeln mit Rindfleisch | 90
+China | Guoqiao mixian | Über-die-Brücke-Reisnudeln in heißer Brühe | 120
+China | Luosifen | Reisnudeln in Flussschneckenbrühe | 120
+China | Suanlafen | Scharf-saure Glasnudeln | 30
+China | Yangrou paomo | Lammsuppe mit Fladenbrotstückchen | 180
+China | Dazhu gansi | Fein geschnittener Tofu in Brühe | 60
+China | Wenchang ji | Pochiertes Huhn aus Hainan | 75
+China | Xinjiang zhuafan | Reispfanne mit Lamm und Möhren aus Xinjiang | 80
+China | Boluo chaofan | Gebratener Reis mit Ananas | 30
+China | Chou doufu | Frittierter fermentierter Tofu | 30
+China | Tanghulu | Kandierte Weißdornfrüchte am Spieß | 25
+China | Babao fan | Acht-Schätze-Klebreis mit Früchten und Bohnenpaste | 100
+
+# Kolumbien
+Kolumbien | Tamal tolimense | Mais-Reis-Tamal mit Fleisch im Bananenblatt | 240
+Kolumbien | Lechona | Gefülltes Spanferkel mit Reis und Erbsen | 480
+Kolumbien | Sobrebarriga | Geschmorte Rinderflanke in Tomaten-Zwiebel-Sauce | 180
+Kolumbien | Arroz con coco | Kokosreis | 45
+Kolumbien | Mondongo | Kuttelsuppe mit Gemüse | 180
+Kolumbien | Changua | Milchsuppe mit Ei und Brot | 15
+Kolumbien | Mote de queso | Yamssuppe mit Käse | 60
+Kolumbien | Pescado frito | Ganzer frittierter Fisch | 30
+Kolumbien | Cazuela de mariscos | Meeresfrüchteeintopf mit Kokosmilch | 60
+Kolumbien | Chicharrón | Knusprig gebratener Schweinebauch | 70
+Kolumbien | Fríjoles antioqueños | Rote Bohnen mit Schweinefleisch nach Antioquia-Art | 150
+Kolumbien | Arepa de choclo | Süßer Maisfladen mit Käse | 35
+Kolumbien | Arroz con leche | Milchreis mit Zimt | 45
+Kolumbien | Brevas con arequipe | Feigen in Sirup mit Karamellcreme | 90
+Kolumbien | Cocadas | Kokosmakronen | 45
+Kolumbien | Carne a la llanera | Am offenen Feuer gegrilltes Rindfleisch | 240
+Kolumbien | Carimañolas | Frittierte Maniokröllchen mit Fleischfüllung | 60
+Kolumbien | Aborrajados | Frittierte Kochbananen mit Käsefüllung | 45
+Kolumbien | Mute santandereano | Kräftige Mais-Fleisch-Suppe aus Santander | 180
+Kolumbien | Caldo de costilla | Rinderrippensuppe mit Kartoffeln | 100
+Kolumbien | Arroz atollado | Saftiger Reis mit Huhn und Wurst | 75
+Kolumbien | Calentado | Aufgewärmter Reis mit Bohnen und Ei | 20
+Kolumbien | Chuleta valluna | Dünnes paniertes Schweineschnitzel | 35
+Kolumbien | Cocido boyacense | Eintopf mit Fleisch und Andenknollen | 120
+Kolumbien | Cuy asado | Gegrilltes Meerschweinchen | 90
+Kolumbien | Asado huilense | Mariniertes Schweinefleisch aus dem Ofen | 240
+Kolumbien | Cuchuco de trigo | Weizensuppe mit Schweinefleisch | 120
+Kolumbien | Mazamorra chiquita | Maissuppe mit Fleisch, Kutteln und Gemüse | 150
+Kolumbien | Posta negra cartagenera | Rinderbraten in dunkler, süßlicher Sauce | 180
+Kolumbien | Arroz con pollo | Reis mit Huhn und Gemüse | 60
+Kolumbien | Rondón | Fisch-Kokos-Eintopf von den Karibikinseln | 75
+Kolumbien | Encocado de pescado | Fisch in Kokossauce | 45
+Kolumbien | Pusandao de bagre | Welseintopf mit Kochbanane und Maniok | 75
+Kolumbien | Muchacho relleno | Gefüllter Rinderbraten | 180
+Kolumbien | Cayeye | Püree aus grünen Bananen mit Käse | 35
+Kolumbien | Butifarra soledeña | Kleine Rindfleischwürste mit Limette | 60
+Kolumbien | Marranitas | Kochbananenbällchen mit Schweinefleischfüllung | 50
+Kolumbien | Bizcochos de achira | Käsegebäck aus Achira-Stärke | 45
