@@ -173,3 +173,64 @@ Australien | Pavlova | Baisertorte mit Sahne und frischen Früchten | 120
 Guyana | Black Fruit Cake | Dunkler Kuchen mit in Rum eingelegten Früchten | 180
 Italien | Panforte di Siena | Dichter Gewürzkuchen mit Mandeln und kandierten Früchten | 60
 Sri Lanka | Love Cake | Grießkuchen mit Cashews und Gewürzen | 90
+
+# --- TasteAtlas Awards 26/27: Kuchen (Platz 46 bis 100) ---
+Vietnam | Bánh da lợn | Gedämpfter Schichtkuchen aus Tapioka, Mungbohnen und Pandan | 75
+Vietnam | Bánh chuối | Vietnamesischer Bananenkuchen | 75
+Polen | Kołocz śląski | Schlesischer Blechkuchen mit Mohn, Quark oder Apfel und Streuseln | 120
+Ungarn | Esterházy torta | Nussbaiser-Torte mit Buttercreme | 150
+Ungarn | Zserbó | Schichtschnitte mit Aprikose, Walnuss und Schokoguss | 150
+Ungarn | Rigó Jancsi | Schokobiskuit-Würfel mit Kakaosahne | 120
+Ungarn | Mézes krémes | Honigschnitte mit Grießcreme | 120
+Tschechien | Bublanina | Lockerer Rührkuchen mit Kirschen oder anderem Obst | 60
+Russland | Smetannik | Schichttorte mit Schmandcreme | 120
+Russland | Ptichye moloko | Vogelmilch-Torte: luftiges Soufflé mit Schokoguss | 150
+Italien | Torta ricotta e pere | Haselnussbiskuit mit Ricotta-Birnen-Creme | 120
+Italien | Ciambella | Einfacher Rührkuchen in Ringform | 60
+Frankreich | Charlotte russe | Löffelbiskuit-Torte mit Bayerischer Creme | 240
+Frankreich | Financier | Kleine Mandelküchlein mit brauner Butter | 40
+Indonesien | Kue lapis | Gedämpfter bunter Schichtkuchen mit Kokosmilch | 75
+Deutschland | Butterkuchen | Hefeblechkuchen mit Butter, Zucker und Mandeln | 100
+Deutschland | Mohnkuchen | Kuchen mit saftiger Mohnfüllung | 90
+Kroatien | Mađarica | Dünne Teigschichten mit Schokoladencreme | 120
+Kroatien | Rapska torta | Spiralförmige Mandeltorte von der Insel Rab | 120
+Vereinigtes Königreich | Lemon drizzle cake | Zitronenkuchen, mit Zitronensirup getränkt | 65
+Griechenland | Karydopita | Walnusskuchen in Sirup | 70
+Ukraine | Kyivski tort | Kiewer Torte aus Nussbaiser und Buttercreme | 240
+USA | Blackout Cake | Schokotorte mit Schokopudding aus Brooklyn | 120
+USA | Coconut Cake | Schichttorte mit Kokoscreme | 100
+USA | Boston Cream Pie | Biskuit mit Vanillecreme und Schokoguss | 90
+USA | Devil's Food Cake | Saftige, dunkle Schokoladentorte | 90
+USA | Red Velvet Cake | Rote Schichttorte mit Frischkäsecreme | 90
+Serbien | Lenja pita | "Fauler" Blechkuchen mit Apfelfüllung | 75
+Argentinien | Milhojas de dulce de leche | Blätterteigschichten mit Dulce de leche | 60
+Argentinien | Postre Balcarce | Biskuittorte mit Baiser, Sahne und Maronen | 120
+Österreich | Marillenfleck | Blechkuchen mit Marillen | 60
+Jamaika | Jamaican rum cake | Dunkler Kuchen mit in Rum getränkten Trockenfrüchten | 120
+Australien | Lamington | Biskuitwürfel mit Schokolade und Kokosraspeln | 75
+Nicaragua | Pio quinto | In Rum getränkter Kuchen mit Vanillecreme | 90
+Rumänien | Amandine | In Sirup getränkte Schokoladenschnitten mit Schokocreme | 120
+Uruguay | Chajá | Biskuittorte mit Pfirsich, Sahne und Baiser | 100
+Indien | Chhena poda | Gebackener Frischkäsekuchen aus Odisha | 90
+
+# --- Weihnachtliche Pies und Gebäck der Welt ---
+Polen | Kulebiak | Gebackene Teigrolle mit Sauerkraut und Pilzen | 120
+Italien | Pizza di scarola | Gedeckte Teigpastete mit Endivie, Oliven und Pinienkernen | 120
+Kroatien | Poljički soparnik | Dünner Teigfladen mit Mangoldfüllung | 60
+Bulgarien | Tikvenik | Süße Filoteig-Rolle mit Kürbis und Walnüssen | 75
+Bulgarien | Banitsa with kasmeti | Käse-Filogebäck mit versteckten Glückszetteln zu Neujahr | 75
+Malta | Qagħaq tal-għasel | Teigringe mit würziger Sirupfüllung | 90
+Griechenland | Savory Vasilopita | Herzhafte Neujahrspastete mit Fleisch und versteckter Münze | 120
+
+# --- TasteAtlas Awards 26/27: Gebäck (Platz 1 bis 40) ---
+Schweden | Kanelbulle | Zimtschnecke mit Kardamom | 120
+Griechenland | Galaktoboureko | Filoteig mit Grießcreme in Sirup | 90
+Griechenland | Tiropita | Filoteig-Pastete mit Feta | 60
+Griechenland | Kalitsounia | Kleine kretische Käsetaschen | 75
+Nordmazedonien | Zelnik | Gerollte Teigpastete mit Kohl oder Blattgemüse | 90
+Kasachstan | Samsa | Gebackene Teigtaschen mit Fleisch und Zwiebeln | 90
+Indien | Bhatura | Luftiges, frittiertes Fladenbrot | 60
+Russland | Elesh | Tatarische Pastetchen mit Huhn und Kartoffeln | 90
+Russland | Pirozhki | Gefüllte Hefeteigtaschen | 120
+Ukraine | Chebureki | Frittierte Teigtaschen mit Hackfleisch | 60
+Rumänien | Papanași | Quark-Krapfen mit Schmand und Marmelade | 45
