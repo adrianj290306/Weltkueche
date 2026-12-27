@@ -283,3 +283,382 @@ Kanada | Cod au Gratin | Kabeljau in Käsesauce überbacken | 50
 Kroatien | Bakalar na bijelo | Stockfisch mit Kartoffeln, Knoblauch und Olivenöl | 90
 Island | Saltfiskur með kartöflum | Gekochter Salzfisch mit Kartoffeln | 40
 USA | Smoked Cod Chowder | Cremige Suppe mit geräuchertem Kabeljau und Kartoffeln | 45
+
+# --- Länderlisten: Griechenland, Tschechien, Dänemark, Bulgarien, Belarus ---
+
+# Griechenland
+Griechenland | Dolmades | Gefüllte Weinblätter mit Reis und Kräutern | 90
+Griechenland | Fakes | Griechische Linsensuppe | 50
+Griechenland | Soutzoukakia | Hackröllchen mit Kreuzkümmel in Tomatensauce | 60
+Griechenland | Keftedes | Gebratene Hackbällchen mit Minze | 40
+Griechenland | Gigantes plaki | Riesenbohnen in Tomatensauce aus dem Ofen | 150
+Griechenland | Stifado | Rinderschmortopf mit Perlzwiebeln und Zimt | 150
+Griechenland | Briam | Ofengemüse mit Kartoffeln, Zucchini und Aubergine | 90
+Griechenland | Revithada | Langsam gegarter Kichererbseneintopf | 180
+Griechenland | Taramosalata | Creme aus Fischrogen | 20
+Griechenland | Melitzanosalata | Creme aus gerösteten Auberginen | 50
+Griechenland | Baklava | Filoteig mit Nüssen und Honigsirup | 90
+Griechenland | Loukoumades | Frittierte Hefebällchen mit Honig und Zimt | 75
+Griechenland | Kokoretsi | Gegrillte Lamminnereien am Spieß | 240
+Griechenland | Arni sti souvla | Ganzes Lamm am Drehspieß, klassisch zu Ostern | 360
+Griechenland | Bifteki | Gegrillte Hacksteaks mit Kräutern | 35
+Griechenland | Bekri meze | Würzige Schweinepfanne in Wein-Tomatensauce | 60
+Griechenland | Arni frikase | Lamm mit Salat und Kräutern in Ei-Zitronen-Sauce | 120
+Griechenland | Pastitsada | Fleisch in würziger Tomatensauce mit dicken Nudeln aus Korfu | 150
+Griechenland | Sofrito | Kalbfleisch in Knoblauch-Weißweinsauce aus Korfu | 120
+Griechenland | Kalamarakia tiganita | Frittierte Tintenfischringe | 25
+Griechenland | Garides saganaki | Garnelen in Tomatensauce mit Feta | 30
+Griechenland | Sardeles psites | Gegrillte Sardinen | 25
+Griechenland | Gavros tiganitos | Frittierte Sardellen | 25
+Griechenland | Psari plaki | Ofenfisch mit Tomaten und Zwiebeln | 60
+Griechenland | Bourdeto | Scharfer Fischtopf aus Korfu | 45
+Griechenland | Soupies me spanaki | Tintenfisch mit Spinat | 70
+Griechenland | Mydopilafo | Reis mit Miesmuscheln | 45
+Griechenland | Fava | Püree aus gelben Platterbsen | 50
+Griechenland | Kolokithokeftedes | Zucchinipuffer mit Kräutern und Feta | 35
+Griechenland | Domatokeftedes | Tomatenpuffer aus Santorin | 35
+Griechenland | Skordalia | Knoblauch-Kartoffel-Creme | 35
+Griechenland | Fasolakia ladera | Grüne Bohnen in Olivenöl und Tomate | 60
+Griechenland | Anginares a la polita | Artischocken mit Kartoffeln, Möhren und Zitrone | 60
+Griechenland | Bamies | Okraschoten in Tomatensauce | 60
+Griechenland | Horta vrasta | Gekochte Wildkräuter mit Zitrone und Olivenöl | 25
+Griechenland | Pantzarosalata | Salat aus Roter Bete | 50
+Griechenland | Spanakorizo | Spinatreis mit Dill und Zitrone | 40
+Griechenland | Prasorizo | Lauchreis mit Dill und Zitrone | 40
+Griechenland | Imam bayildi | Gefüllte Aubergine mit Zwiebeln und Tomate | 80
+Griechenland | Arakas laderos | Erbsen mit Kartoffeln und Möhren in Olivenöl | 50
+Griechenland | Kotosoupa avgolemono | Hühnersuppe mit Ei und Zitrone | 75
+Griechenland | Magiritsa | Ostersuppe mit Lamminnereien und Kräutern | 120
+Griechenland | Kakavia | Griechische Fischersuppe | 60
+Griechenland | Trahanas soupa | Suppe aus fermentiertem Weizen und Milch | 30
+Griechenland | Gamopilafo | Kretischer Hochzeitsreis in Fleischbrühe | 120
+Griechenland | Hohli bourbouristi | Kretische gebratene Schnecken mit Rosmarin und Essig | 45
+Griechenland | Tsigariasto | Kretisches Lamm- oder Ziegenfleisch, in Olivenöl geschmort | 120
+Griechenland | Kouneli krasato | Kaninchen in Rotwein | 100
+Griechenland | Hirino me selino | Schweinefleisch mit Sellerie in Ei-Zitronen-Sauce | 100
+Griechenland | Hilopites me kotopoulo | Eiernudeln mit Huhn in Tomatensauce | 70
+Griechenland | Chaniotiko boureki | Zucchini-Kartoffel-Auflauf mit Mizithra aus Chania | 100
+Griechenland | Ladenia | Fladenbrot mit Tomaten und Zwiebeln von der Insel Kimolos | 90
+Griechenland | Batzina | Teiglose Zucchinipastete mit Feta | 70
+Griechenland | Prasopita | Filoteig-Pastete mit Lauch | 80
+Griechenland | Kreatopita | Filoteig-Pastete mit Fleisch | 100
+Griechenland | Koulouri Thessalonikis | Sesamkringel aus Thessaloniki | 100
+Griechenland | Lagana | Fladenbrot mit Sesam zum Rosenmontag | 120
+Griechenland | Tyropsomo | Käsebrot mit Feta | 120
+Griechenland | Sfakiani pita | Dünner Käsefladen mit Honig aus Kreta | 50
+Griechenland | Kataifi | Engelshaar-Röllchen mit Nüssen in Sirup | 80
+Griechenland | Ravani | Grießkuchen in Sirup | 60
+Griechenland | Rizogalo | Griechischer Milchreis mit Zimt | 45
+Griechenland | Diples | Frittierte Teigblätter mit Honig und Nüssen | 60
+Griechenland | Glyka tou koutaliou | In Sirup eingelegte Früchte | 90
+Griechenland | Halvas simigdalenios | Grießhalva mit Nüssen und Zimt | 35
+Griechenland | Pasteli | Sesamriegel mit Honig | 25
+Griechenland | Moustalevria | Traubenmostpudding mit Nüssen | 40
+Griechenland | Loukoumi | Weiches Konfekt mit Rosenaroma | 90
+Griechenland | Pagoto kaimaki | Eis mit Mastix und Salep | 240
+
+# Tschechien
+Tschechien | Houskový knedlík | Böhmische Semmelknödel in Scheiben | 90
+Tschechien | Řízek | Paniertes Schnitzel mit Kartoffeln | 35
+Tschechien | Bramborové knedlíky plněné uzeným | Kartoffelknödel, gefüllt mit Rauchfleisch | 75
+Tschechien | Pečené vepřové koleno | Gebratene Schweinshaxe mit Senf und Meerrettich | 180
+Tschechien | Trdelník | Baumstriezel mit Zucker und Zimt | 120
+Tschechien | Zelňačka | Sauerkrautsuppe mit Wurst | 60
+Tschechien | Kulajda | Cremige Pilz-Dill-Suppe mit Ei | 45
+Tschechien | Dršťková polévka | Würzige Kuttelsuppe | 180
+Tschechien | Selská omeleta | Bauernomelett mit Kartoffeln und Speck | 25
+Tschechien | Utopenec | Sauer eingelegte Würste mit Zwiebeln | 30
+Tschechien | Nakládaný hermelín | In Öl eingelegter Weichkäse | 20
+Tschechien | Tlačenka | Presskopf mit Zwiebeln und Essig | 240
+Tschechien | Paštika | Hausgemachte Leberpastete | 120
+Tschechien | Ovocné knedlíky | Süße Obstknödel mit Quark und Butter | 60
+Tschechien | Buchty | Gefüllte Hefebuchteln | 120
+Tschechien | Medovník | Honigschichttorte mit Walnüssen | 150
+Tschechien | Pečená kachna | Entenbraten mit Rotkraut und Knödeln | 150
+Tschechien | Moravský vrabec | Mährischer Spatz: gebratene Schweinefleischwürfel mit Kraut | 100
+Tschechien | Španělský ptáček | Rinderroulade mit Ei, Gurke und Wurst | 120
+Tschechien | Rajská omáčka | Rindfleisch in süßlicher Tomatensauce | 120
+Tschechien | Koprová omáčka | Dillrahmsauce mit Rindfleisch und Ei | 90
+Tschechien | Smažený kapr | Panierter Karpfen zu Weihnachten | 35
+Tschechien | Bramborový salát | Kartoffelsalat mit Gemüse und Mayonnaise | 60
+Tschechien | Svatomartinská husa | Martinsgans mit Rotkraut und Knödeln | 210
+Tschechien | Pečený králík | Kaninchenbraten mit Knoblauch | 100
+Tschechien | Znojemská hovězí pečeně | Rinderbraten in Gurkensauce nach Znaimer Art | 150
+Tschechien | Segedínský guláš | Gulasch mit Sauerkraut und Rahm | 100
+Tschechien | Kuře na paprice | Huhn in Paprikarahmsauce | 70
+Tschechien | Čočka na kyselo | Säuerliche Linsen mit Ei und Zwiebeln | 50
+Tschechien | Houbový kuba | Graupenauflauf mit Pilzen zu Heiligabend | 80
+Tschechien | Šunkofleky | Nudelauflauf mit Schinken | 60
+Tschechien | Sekaná | Böhmischer Hackbraten | 80
+Tschechien | Jitrnice | Gebratene Brühwurst mit Innereien | 40
+Tschechien | Jelito | Gebratene Blutwurst mit Graupen | 40
+Tschechien | Olomoucké tvarůžky | Olmützer Quargel mit Zwiebeln und Brot | 10
+Tschechien | Pražská šunka | Prager Schinken am Knochen | 240
+Tschechien | Hovězí vývar | Rinderbrühe mit Nudeln | 150
+Tschechien | Krkonošské kyselo | Sauerteigsuppe mit Pilzen und Ei aus dem Riesengebirge | 60
+Tschechien | Dukátové buchtičky | Kleine Dukatenbuchteln mit Vanillesauce | 100
+Tschechien | Bábovka | Böhmischer Napfkuchen | 75
+Tschechien | Bramborové knedlíky | Kartoffelknödel in Scheiben | 60
+Tschechien | Karlovarský knedlík | Karlsbader Knödel mit Semmelwürfeln und Kräutern | 60
+Tschechien | Chlupaté knedlíky | Knödel aus rohen Kartoffeln | 50
+Tschechien | Rybí polévka | Fischsuppe zu Heiligabend | 60
+Tschechien | Hrachová polévka | Erbsensuppe mit Speck | 75
+Tschechien | Fazolová polévka | Kräftige Bohnensuppe | 75
+Tschechien | Gulášová polévka | Gulaschsuppe | 90
+Tschechien | Prdelačka | Schlachtsuppe mit Blut und Graupen | 90
+Tschechien | Smažený květák | Panierter Blumenkohl | 35
+Tschechien | Houbová smaženice | Rührei mit Pilzen | 25
+Tschechien | Karbanátky | Böhmische Frikadellen | 35
+Tschechien | Katův šleh | Scharfe Fleischpfanne mit Paprika | 35
+Tschechien | Ovar | Gekochtes Schweinefleisch mit Meerrettich | 120
+Tschechien | Škvarky | Ausgelassene Schweinegrieben | 50
+Tschechien | Tatarský biftek | Rindertatar mit Knoblauchbrot | 20
+Tschechien | Topinky | Geröstetes Knoblauchbrot | 15
+Tschechien | Šoulet | Erbsen und Graupen mit Rauchfleisch | 100
+Tschechien | Slezské nebe | Schlesisches Himmelreich: Rauchfleisch mit Backobstsauce | 100
+Tschechien | Velikonoční nádivka | Osterliche Semmelfüllung mit Rauchfleisch und Kräutern | 70
+Tschechien | Dušené ledvinky | Geschmorte Nieren in Sauce | 40
+Tschechien | Plněné papriky | Gefüllte Paprika in Tomatensauce | 90
+Tschechien | Houbová omáčka | Pilzrahmsauce mit Knödeln | 45
+Tschechien | Kančí se šípkovou omáčkou | Wildschwein in Hagebuttensauce | 150
+Tschechien | Valašský kontrabáš | Walachische Pfanne mit Getreide, Kartoffeln und Speck | 60
+Tschechien | Rohlík | Tschechisches Weizenhörnchen | 120
+Tschechien | Žemlovka | Semmelauflauf mit Äpfeln und Quark | 70
+Tschechien | Šišky s mákem | Kartoffelnudeln mit Mohn und Zucker | 60
+Tschechien | Lívance | Kleine Hefepfannkuchen mit Marmelade | 60
+Tschechien | Palačinky | Dünne Pfannkuchen mit süßer Füllung | 30
+Tschechien | Koblihy | Krapfen mit Marmelade | 120
+Tschechien | Jablečný závin | Apfelstrudel mit Zimt | 75
+Tschechien | Makovec | Mohnkuchen aus Rührteig | 70
+Tschechien | Rýžový nákyp | Reisauflauf mit Obst | 70
+Tschechien | Krupicová kaše | Grießbrei mit Kakao und Butter | 15
+Tschechien | Větrník | Großer Windbeutel mit Karamellcreme | 100
+Tschechien | Věneček | Brandteigkranz mit Vanillecreme | 80
+Tschechien | Rakvičky | Mürbes Schaumgebäck mit Schlagsahne | 90
+Tschechien | Indiánek | Schokoüberzogenes Schaumgebäck | 90
+Tschechien | Hořické trubičky | Gefüllte Waffelröllchen aus Hořice | 75
+Tschechien | Pardubický perník | Pardubitzer Lebkuchen | 90
+Tschechien | Štramberské uši | Lebkuchentüten aus Štramberk | 60
+Tschechien | Jidáše | Osterliches Hefegebäck mit Honig | 120
+Tschechien | Velikonoční beránek | Osterlamm aus Rührteig | 75
+Tschechien | Vanilkové rohlíčky | Vanillekipferl | 60
+Tschechien | Lázeňské oplatky | Karlsbader Oblaten mit Nussfüllung | 60
+Tschechien | Boží milosti | Knuspriges Fettgebäck mit Puderzucker | 50
+Tschechien | Kremrole | Schaumrollen aus Blätterteig | 80
+
+# Dänemark
+Dänemark | Flødeboller | Schokoküsse mit Schaumfüllung | 75
+Dänemark | Marinerede sild | Marinierte Heringe mit Zwiebeln | 30
+Dänemark | Bornholmske saltstegte sild | Gebratener Salzhering mit Zwiebeln aus Bornholm | 40
+Dänemark | Bakskuld | Gesalzener, geräucherter Plattfisch, in Butter gebraten | 30
+Dänemark | Røget makrel | Geräucherte Makrele | 60
+Dänemark | Agurkesalat | Süßsaurer Gurkensalat | 20
+Dänemark | Flæskesvær | Knusprige Schweineschwarte | 60
+Dänemark | Flæskestegssandwich | Brötchen mit Schweinebraten, Rotkohl und Gurke | 30
+Dänemark | Sigtebrød | Helles Roggenmischbrot | 180
+Dänemark | Varme hveder | Warme Kardamombrötchen zum Buß- und Bettag | 150
+Dänemark | Mørbradbøffer | Schweinefilet mit geschmorten Zwiebeln | 40
+Dänemark | Benløse fugle | Rinderrouladen mit Speck in Sauce | 120
+Dänemark | Hjerter i flødesovs | Gefüllte Herzen in Rahmsauce | 120
+Dänemark | Stegt lever | Gebratene Leber mit Zwiebeln | 25
+Dänemark | Stegt gås | Gänsebraten mit Äpfeln und Pflaumen | 240
+Dänemark | Gammeldags oksesteg | Rinderbraten nach alter Art | 150
+Dänemark | Hamburgerryg | Gekochter, leicht geräucherter Schweinerücken | 90
+Dänemark | Grønkålssuppe | Grünkohlsuppe | 75
+Dänemark | Aspargessuppe | Cremige Spargelsuppe | 35
+Dänemark | Kærnemælksvælling | Warme süße Buttermilchsuppe | 30
+Dänemark | Finker | Süßsaure Innereienpfanne mit Äpfeln und Zwiebeln | 60
+Dänemark | Brunkager | Dünne braune Gewürzkekse mit Mandeln | 75
+Dänemark | Jordbærtærte | Erdbeertarte mit Marzipan und Creme | 90
+Dänemark | Honningkager | Honigkuchen mit Schokolade | 75
+Dänemark | Kajkager | Froschtörtchen mit grünem Marzipan | 90
+Dänemark | Kartoffelkager | Cremegebäck mit Marzipan und Kakao, ganz ohne Kartoffeln | 80
+Dänemark | Sønderjysk rugbrødslagkage | Südjütische Roggenbrottorte mit Johannisbeeren und Sahne | 75
+Dänemark | Bedstefars skæg | Kuchen mit Marmelade und Baiserhaube | 60
+
+# Bulgarien
+Bulgarien | Kebapche | Gegrillte Hackröllchen mit Kreuzkümmel | 30
+Bulgarien | Kyufte | Gegrillte Hackfrikadellen | 30
+Bulgarien | Meshana skara | Gemischte Grillplatte | 45
+Bulgarien | Musaka | Kartoffel-Hack-Auflauf mit Joghurtguss | 90
+Bulgarien | Bob chorba | Bohnensuppe mit Minze | 120
+Bulgarien | Lyutenitsa | Aufstrich aus Paprika und Tomaten | 120
+Bulgarien | Snezhanka | Joghurtsalat mit Gurke, Knoblauch und Dill | 15
+Bulgarien | Patatnik | Kartoffelkuchen mit Minze aus den Rhodopen | 75
+Bulgarien | Kapama | Schmortopf mit Fleischsorten und Sauerkraut aus Bansko | 240
+Bulgarien | Shkembe chorba | Kuttelsuppe mit Knoblauch und Essig | 180
+Bulgarien | Palneni chushki | Gefüllte Paprika mit Hack und Reis | 90
+Bulgarien | Katmi | Traditionelle Hefepfannkuchen | 60
+Bulgarien | Kiselo mlyako | Bulgarischer Joghurt | 240
+Bulgarien | Lukanka | Flach gepresste, getrocknete Salami | 240
+Bulgarien | Kozunak | Süßes Osterbrot | 180
+Bulgarien | Sirene po shopski | Käse mit Tomate und Ei aus dem Tontopf | 35
+Bulgarien | Chushki byurek | Panierte Paprika mit Käsefüllung | 50
+Bulgarien | Drob sarma | Lammleber mit Reis und Joghurtguss | 90
+Bulgarien | Cheverme | Ganzes Lamm über offenem Feuer | 360
+Bulgarien | Chomlek | Rindertopf mit Zwiebeln und Knoblauch | 180
+Bulgarien | Kachamak | Maisbrei mit Käse und Butter | 35
+Bulgarien | Rodopski klin | Teigpastete mit Reis und Käse aus den Rhodopen | 75
+Bulgarien | Tutmanik | Hefebrot mit Käse | 120
+Bulgarien | Milinki | Kleine Käse-Hefebrötchen | 110
+Bulgarien | Zelnik | Filogebäck mit Spinat oder Kohl | 75
+Bulgarien | Parlenka | Gegrilltes Fladenbrot | 75
+Bulgarien | Supa topcheta | Suppe mit Hackbällchen und Joghurt | 50
+Bulgarien | Banski starets | Getrocknete Wurstspezialität aus Bansko | 240
+Bulgarien | Kyopolou | Püree aus gerösteten Auberginen und Paprika | 60
+Bulgarien | Kashkaval pane | Panierter Kaschkawal-Käse | 20
+Bulgarien | Karnache | Gegrillte Wurstschnecke | 40
+Bulgarien | Elenski but | Luftgetrockneter Schinken aus Elena | 240
+Bulgarien | Vinen kebap | Fleischragout in Rotweinsauce | 100
+Bulgarien | Tas kebap | Schmorgericht mit Fleisch, Zwiebeln und Tomaten | 100
+Bulgarien | Kyufteta po chirpanski | Hackbällchen mit Kartoffeln in Tomatensauce | 75
+Bulgarien | Rulo Stefani | Hackbraten mit Ei und Gemüse | 80
+Bulgarien | Nikuldenski sharan | Karpfen mit Walnussfüllung zum Nikolaustag | 90
+Bulgarien | Katino meze | Fleisch-Leber-Pilz-Pfanne | 40
+Bulgarien | Kurban chorba | Festliche Lammsuppe | 150
+Bulgarien | Ribena chorba | Bulgarische Fischsuppe | 60
+Bulgarien | Supa ot kopriva | Brennnesselsuppe | 35
+Bulgarien | Leshta yahniya | Linseneintopf | 50
+Bulgarien | Spanachena supa | Spinatsuppe | 35
+Bulgarien | Gabena supa | Pilzsuppe | 40
+Bulgarien | Pacha | Sülze aus Schweinefleisch mit Knoblauch | 240
+Bulgarien | Smilyanski bob | Große Bohnen aus Smilyan in Tomatensauce | 150
+Bulgarien | Tsarska turshiya | Sauer eingelegtes Mischgemüse | 45
+Bulgarien | Salata ot pecheni chushki | Salat aus gerösteten Paprika mit Knoblauch | 40
+Bulgarien | Katak | Käse-Joghurt-Creme mit Paprika | 30
+Bulgarien | Skumriya s vinen sos | Makrele in Weinsauce | 45
+Bulgarien | Palneni tikvichki | Gefüllte Zucchini | 75
+Bulgarien | Tatarsko kyufte | Hacksteak mit Käsefüllung | 40
+Bulgarien | Drusan kebap | In der Pfanne geschwenktes Fleisch mit Gemüse | 50
+Bulgarien | Svinsko s kiselo zele | Schweinefleisch mit Sauerkraut | 120
+Bulgarien | Svinsko s oriz | Schweinefleisch mit Reis aus dem Ofen | 90
+Bulgarien | Pile s oriz | Huhn mit Reis aus dem Ofen | 80
+Bulgarien | Bob s nadenitsa | Bohnen mit Wurst | 120
+Bulgarien | Palneni domati | Gefüllte Tomaten | 70
+Bulgarien | Midi s oriz | Miesmuscheln mit Reis | 45
+Bulgarien | Parzhena tsatsa | Frittierte Sprotten | 20
+Bulgarien | Parzheni tikvichki s kiselo mlyako | Gebratene Zucchini mit Knoblauchjoghurt | 25
+Bulgarien | Kartofeni kyufteta | Kartoffelpuffer mit Käse | 45
+Bulgarien | Ribena plakiya | Ofenfisch mit Tomaten und Zwiebeln | 60
+Bulgarien | Pogacha | Festliches rundes Brot | 150
+Bulgarien | Gevrek | Weicher Sesamkringel | 100
+Bulgarien | Popara | Brotbrei mit Käse und Butter | 15
+Bulgarien | Kiflichki | Kleine gefüllte Hefehörnchen | 110
+Bulgarien | Palachinki | Dünne Pfannkuchen mit Marmelade | 30
+Bulgarien | Marudnik | Dicke Pfannkuchen aus den Rhodopen | 30
+Bulgarien | Kashkavalki | Kleine Käsegebäcke | 60
+Bulgarien | Luchnik | Herzhafte Pastete mit Zwiebeln | 80
+Bulgarien | Maslenki | Mürbeteigkekse mit Marmelade | 50
+Bulgarien | Medenki | Honigkekse mit Schokolade | 50
+Bulgarien | Praskovki | Gefüllte Kekse in Pfirsichform | 75
+Bulgarien | Skalichki | Schokoladenkuchen-Pyramiden mit Kokos | 90
+Bulgarien | Kazanlashki kurabii | Mürbe Kekse aus Kasanlak | 45
+Bulgarien | Tulumbichki | Frittiertes Spritzgebäck in Sirup | 60
+Bulgarien | Revane | Biskuit-Grieß-Kuchen in Sirup | 60
+Bulgarien | Kadaif | Engelshaar-Dessert mit Walnüssen in Sirup | 75
+Bulgarien | Baklava | Filoteig mit Walnüssen in Sirup | 90
+Bulgarien | Pechena tikva s orehi | Gebackener Kürbis mit Walnüssen und Honig | 60
+Bulgarien | Slanchogledova halva | Halva aus Sonnenblumenkernen | 60
+Bulgarien | Mlyako s oriz | Milchreis mit Zimt | 40
+Bulgarien | Krem karamel | Karamellpudding | 75
+Bulgarien | Oshav | Kompott aus Trockenfrüchten | 40
+Bulgarien | Sladko ot rozi | Konfitüre aus Rosenblättern | 60
+Bulgarien | Boza | Süßliches, leicht vergorenes Getreidegetränk | 240 | na
+Bulgarien | Ayran | Kaltes Joghurtgetränk mit Salz | 5 | na
+
+# Belarus
+Belarus | Khaladnik | Kalte Rote-Bete-Suppe mit Kefir und Ei | 40
+Belarus | Klyotski | Klöße mit Speck und Zwiebeln | 50
+Belarus | Halubtsy | Kohlrouladen mit Fleisch und Reis | 100
+Belarus | Babka | Kartoffelauflauf mit Speck | 90
+Belarus | Krupnik | Graupensuppe mit Gemüse | 60
+Belarus | Kishka | Gebackene Wurst mit Kartoffelfüllung | 120
+Belarus | Zrazy | Gefüllte Hack- oder Kartoffelbuletten | 60
+Belarus | Nalistniki | Gefüllte dünne Pfannkuchen mit Quark | 45
+Belarus | Syrniki | Gebratene Quarkküchlein | 30
+Belarus | Smazhenka | Teigfladen mit Fleisch und Käse | 50
+Belarus | Hrybny sup | Cremige Pilzsuppe | 50
+Belarus | Pirazhki | Gefüllte Hefeteigtaschen | 110
+Belarus | Vareniki | Gekochte Teigtaschen mit Kartoffeln oder Quark | 75
+Belarus | Tsybriki | Frittierte Kartoffelbällchen | 45
+Belarus | Borshch | Rote-Bete-Suppe mit Schmand | 90
+Belarus | Salyanka | Säuerliche Suppe mit Fleisch, Gurken und Zitrone | 75
+Belarus | Kutsya | Getreidespeise mit Honig, Mohn und Trockenfrüchten | 75
+Belarus | Kulaha | Dicke Süßspeise aus Beeren und Mehl | 40
+Belarus | Kisel | Warmes, angedicktes Beerengetränk | 25 | na
+Belarus | Zhur | Saure Hafersuppe | 60
+Belarus | Zatsirka | Milchsuppe mit Mehlklümpchen | 25
+Belarus | Polivka | Getreidesuppe mit Gemüse | 60
+Belarus | Tsura | Kalte Brotsuppe mit Radieschen | 15
+Belarus | Batsvinne | Suppe aus Rübenblättern und Roter Bete | 50
+Belarus | Kapusta | Kohlsuppe | 75
+Belarus | Markounaya polivka | Möhrensuppe mit Getreide | 45
+Belarus | Sup z krapivy | Brennnesselsuppe | 35
+Belarus | Sup sa shchaua | Sauerampfersuppe mit Ei | 35
+Belarus | Rybnaya yushka | Klare Fischsuppe | 50
+Belarus | Posnaya yushka z mentuza | Fastensuppe mit Quappe | 50
+Belarus | Sup z indychki z klyotskami | Truthahnsuppe mit Klößchen | 100
+Belarus | Sup z husinykh vantrobau | Suppe mit Gänseklein | 100
+Belarus | Sup z rakau | Flusskrebssuppe | 60
+Belarus | Sup-kasha z morkvy | Dicke Möhren-Getreide-Suppe | 45
+Belarus | Kisly sup z sushanay ryby | Saure Suppe mit Trockenfisch | 70
+Belarus | Gramatka | Traditionelle Biersuppe | 30
+Belarus | Supchyk z prosa z chasnakom | Hirsesuppe mit Knoblauch | 40
+Belarus | Kapytka | Kartoffelklößchen mit Speck | 60
+Belarus | Komy | Kartoffelkugeln mit Schmand | 50
+Belarus | Kartaflaniki | Buletten aus gekochten Kartoffeln | 45
+Belarus | Prazhany harokh | Geröstete Erbsen mit Speck | 60
+Belarus | Talakno | Brei aus geröstetem Hafermehl | 15
+Belarus | Kalatusha | Mit Mehl gebundene dicke Suppe | 35
+Belarus | Hretskaya kasha pa-radzivilausku | Buchweizenauflauf nach Radziwill-Art | 75
+Belarus | Pelyukhi z hretskay muki | Traditionelle Speise aus Buchweizenmehl | 45
+Belarus | Prasyanaya kasha z harbuzom | Hirsebrei mit Kürbis | 45
+Belarus | Sup z harbuza | Cremige Kürbissuppe | 45
+Belarus | Harbuz marynavany | Sauer eingelegter Kürbis | 40
+Belarus | Rahu u harbuze | Ragout, im Kürbis gebacken | 100
+Belarus | Hrybnaya ikra | Pilzkaviar: fein gehackte Pilze mit Zwiebeln | 40
+Belarus | Klinkovy syr | Traditioneller keilförmig gepresster Quarkkäse | 240
+Belarus | Syrnitsa | Quarkauflauf | 60
+Belarus | Zhytni khleb | Roggen-Sauerteigbrot | 240
+Belarus | Palyandvitsa | Luftgetrocknete Schweinelende | 240
+Belarus | Vantrabyanka | Wurst aus Innereien | 150
+Belarus | Syalyanskaya kaubasa | Bauernwurst mit Knoblauch | 100
+Belarus | Svinyya nozhki z fasollyu | Schweinefüße mit Bohnen | 180
+Belarus | Kurytsa u harbuze | Huhn, im Kürbis gegart | 110
+Belarus | Yalavichyna z yablykami | Rindfleisch mit Äpfeln | 120
+Belarus | Pyachysta | Braten aus einem ganzen Fleischstück | 150
+Belarus | Yaytsy farshavanyya hrybami | Gefüllte Eier mit Pilzen | 30
+Belarus | Studzen | Fleisch in Aspik | 240
+Belarus | Karavay | Verziertes Hochzeitsbrot | 210
+Belarus | Sachni | Gebackene Teigtaschen mit Quark | 50
+Belarus | Drachony | Dicke Kartoffelpfannkuchen | 40
+Belarus | Parasya farshavanae kashay | Spanferkel mit Grützefüllung | 240
+Belarus | Kumpyak u zhytnim tsestse | Schinken im Roggenteig | 210
+Belarus | Hryzhanka | Suppe aus Steckrüben | 50
+Belarus | Kulesh | Dicker Getreidebrei mit Speck | 45
+Belarus | Saladukha | Süßlicher Brei aus gemälztem Roggenmehl | 120
+Belarus | Knysh | Gefüllte gebackene Teigtasche | 100
+Belarus | Husinyya vantroby z chornym sousam | Gänseklein in schwarzer Sauce | 100
+Belarus | Yazyk vepruka | Gekochte Wildschweinzunge mit Senf | 150
+Belarus | Kaubasa u pive | Wurst, in Bier geschmort | 45
+Belarus | Frykas z tsyalyatsiny | Kalbsfrikassee | 90
+Belarus | Kraketki z myasam | Kroketten mit Fleischfüllung | 60
+Belarus | Rybnyya halushki | Fischklößchen | 45
+Belarus | Ryba varanaya u malatse | In Milch gegarter Fisch | 35
+Belarus | Shchupak z khrenam | Gebackener Hecht mit Meerrettich | 50
+Belarus | Stronga va ulasnym soku | Forelle im eigenen Saft | 35
+Belarus | Karp u chyrvonym vine | Karpfen in Rotwein | 60
+Belarus | Lamantsy z makavym malakom | Fladenstücke mit Mohnmilch | 60
+Belarus | Slizhyki | Kleine Teigstückchen mit Mohn zu Weihnachten | 60
+Belarus | Lazanki pa-litsvinsku z syram | Nudelflecken mit Käse nach litwinischer Art | 60
+Belarus | Kanfityur z ahrestu | Stachelbeerkonfitüre | 50
+Belarus | Ayernyya tsukaty | Kandierte Kalmuswurzel | 120
+Belarus | Hrushy u myodze pa-radzivilausku | Birnen in Honig nach Radziwill-Art | 50
+Belarus | Khlebny kvas | Vergorenes Brotgetränk | 240 | na
+Belarus | Burachny kvas | Vergorenes Rote-Bete-Getränk | 240 | na
+Belarus | Rauhenya | Traditionelles Malzgetränk | 240 | na
+Belarus | Byarozavik | Getränk aus Birkensaft | 10 | na
+Belarus | Klyanovik | Getränk aus Ahornsaft | 10 | na
+Belarus | Myadukha | Honigwein | 240 | wine
+Belarus | Zbitsen | Heißes Honig-Gewürz-Getränk | 25 | na
+Belarus | Krambambulya | Honig-Gewürz-Likör | 40 | other
